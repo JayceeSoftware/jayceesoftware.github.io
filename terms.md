@@ -1,12 +1,12 @@
 # Terms of Service — Jay Cee Software
 
-_Last updated: 4 November 2026_
+_Last updated: 18 December 2026_
 
 These are the terms for the apps and games Jay Cee Software publishes on Google Play. They are short because the apps are simple: there are no accounts, no subscriptions and no content you upload. If an app you installed is not listed in our [privacy policy](privacy-policy), it is not ours and these terms do not apply to it.
 
 ## Who we are
 
-Jay Cee Software is a one-person developer. The developer's legal name and address are shown on each app's Google Play listing, as the law requires. Contact: **jayceesoftware.studio@gmail.com**.
+Jay Cee Software is a small indie team. Its apps are published from one Google Play developer account, whose legal name and address are shown on each app's Google Play listing, as the law requires. Contact: **jayceesoftware.studio@gmail.com**.
 
 ## What you get
 
