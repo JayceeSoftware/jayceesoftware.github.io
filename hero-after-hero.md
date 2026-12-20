@@ -23,11 +23,11 @@ image: /assets/hero-after-hero/overworld.jpg
 
 Your hero dies, the world remembers, the next hero carries on.
 
-<!-- Swap this video for the YouTube iframe once the trailer is uploaded. -->
+<!-- Swap this video for the YouTube iframe (TQVMC1aKrjM) once the trailer is public. -->
 <div class="hah-video-wrap">
-  <video controls muted playsinline preload="metadata" poster="{{ '/assets/hero-after-hero/poster.png' | relative_url }}" aria-label="One town across two lives: Edda Wade raises stone walls around Ashdale, dies of old age, and twenty years later her daughter Hawise stands inside them.">
-    <source src="{{ '/assets/hero-after-hero/two-lives.mp4' | relative_url }}" type="video/mp4">
-    <a href="{{ '/assets/hero-after-hero/two-lives.mp4' | relative_url }}">Watch the clip (MP4)</a>
+  <video controls playsinline preload="metadata" poster="{{ '/assets/hero-after-hero/poster.png' | relative_url }}" aria-label="Hero After Hero trailer: a living medieval world, raising walls around Westdale, turn-based party combat, a magistrate tax order, death and succession, and the next hero standing inside those walls twenty years later.">
+    <source src="{{ '/assets/hero-after-hero/trailer.mp4' | relative_url }}" type="video/mp4">
+    <a href="{{ '/assets/hero-after-hero/trailer.mp4' | relative_url }}">Watch the trailer (MP4)</a>
   </video>
 </div>
 
