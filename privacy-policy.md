@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Privacy Policy — Jay Cee Software
-description: "How Jay Cee Software's Android apps handle information: no accounts, your data stays on your device, and what ad-supported editions share with Google AdMob."
+title: Privacy Policy
+description: "How Jay Cee Software's Android apps handle information: no accounts, your saved game stays on your device, and what the ad-supported editions share with Google (AdMob ads, and analytics only if you switch it on)."
 ---
 
 # Privacy Policy — Jay Cee Software

@@ -95,7 +95,7 @@ There is an occasional full-screen ad between weeks. There are no in-app purchas
 
 ### Does it work offline?
 
-Yes. Guild Ledger plays offline, with no account; your game is saved on your phone. (Ads are served over the network, so an ad between weeks needs a connection — see our [privacy policy](/privacy-policy).)
+Yes. Guild Ledger plays offline, with no account; your game is saved on your phone.
 
 ### Can heroes die?
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Terms of Service — Jay Cee Software
+title: Terms of Service
 description: "The terms for Jay Cee Software's Android apps: no accounts or subscriptions, free editions with ads, saves stored on your device only."
 ---
 
