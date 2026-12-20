@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Jay Cee Software, home">
+      <img class="brand__mark" src="{{ '/assets/brand/icon-192.png' | relative_url }}" alt="" width="36" height="36">
+      <span class="brand__name">Jay Cee Software</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="{{ '/#games' | relative_url }}"{% if page.url == '/' %} class="is-active"{% endif %}>Games</a>
+      <a href="{{ '/guild-ledger/' | relative_url }}"{% if page.url == '/guild-ledger/' %} class="is-active" aria-current="page"{% endif %}>Guild Ledger</a>
+      <a href="{{ '/hero-after-hero/' | relative_url }}"{% if page.url == '/hero-after-hero/' %} class="is-active" aria-current="page"{% endif %}>Hero After Hero</a>
+      <a href="https://github.com/JayceeSoftware" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>

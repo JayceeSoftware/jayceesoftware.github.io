@@ -1,108 +1,140 @@
 ---
 layout: default
+wide: true
 title: Hero After Hero — your hero dies, the world remembers, the next hero carries on
 description: "Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Farm, build, trade or rule; when your hero dies, the world carries on and you take up someone else's life. Free in the browser and on Windows via itch.io."
 permalink: /hero-after-hero/
 image: /assets/hero-after-hero/overworld.jpg
 ---
 
-<style>
-.hah-play { display: inline-block; padding: 0.65em 1.2em; margin: 0.5em 0 1em; background: #2675c9; color: #fff; border-radius: 6px; text-decoration: none; font-weight: bold; }
-.hah-play:hover, .hah-play:focus { background: #1a5da3; color: #fff; }
-.hah-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1em; margin: 1em 0; }
-.hah-shots figure { margin: 0; }
-.hah-shots img { width: 100%; height: auto; display: block; border-radius: 6px; }
-.hah-shots figcaption { font-size: 0.9em; margin-top: 0.4em; }
-.hah-hero { width: 100%; height: auto; display: block; border-radius: 6px; margin: 1em 0; }
-.hah-video-wrap { position: relative; aspect-ratio: 16 / 9; margin: 1em 0; }
-.hah-video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 6px; }
-.hah-shots img.hah-pixel { image-rendering: pixelated; }
-</style>
+<section class="page-hero">
+  <div class="container page-hero__grid">
+    <div>
+      <span class="pill">Free · Browser &amp; Windows</span>
+      <h1>Hero After Hero</h1>
+      <p class="page-hero__line">Your hero dies, the world remembers, the next hero carries on.</p>
+      <p class="page-hero__desc">You play one person in a world that outlives them. Farm, build, trade or rule. When your hero dies in a fight or of old age, the world carries on and you take up someone else's life elsewhere. What the last hero built, cleared or left behind is still there. Hard, one autosave per world, no undo.</p>
+      <p class="actions">
+        <a class="btn btn--primary" href="https://jaycee-software.itch.io/hero-after-hero">Play free on itch.io (browser &amp; Windows)</a>
+        <a class="btn btn--ghost" href="#screenshots">Screenshots</a>
+      </p>
+    </div>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/TQVMC1aKrjM" title="Hero After Hero trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
 
-# Hero After Hero
+<section class="section" aria-labelledby="how-it-plays">
+  <div class="container split">
+    <div class="prose prose--section">
+      <h2 id="how-it-plays">How it plays</h2>
+      <ul>
+        <li><strong>Start as one person in a living world.</strong> Pick a start in a hamlet, town or city and earn your keep — farm, work a trade, buy a house, hire companions, clear dangers, or run for office.</li>
+        <li><strong>Leave marks that last.</strong> Buy and repair property, let a house to tenants, take on a farming holding, clear bandits or govern a settlement as mayor or ruler.</li>
+        <li><strong>Fight when you must.</strong> Turn-based party fights pit your hero and companions against goblins, bandits, spiders and other threats.</li>
+        <li><strong>When your hero dies, the world goes on.</strong> Death in combat or old age ends that life, not the world. Pick who comes next from candidate starts — an heir inheriting the family house and gold, or a stranger starting fresh in another settlement — and live with what came before.</li>
+      </ul>
+    </div>
+    <aside class="facts" aria-labelledby="in-short">
+      <h2 id="in-short">The game in short</h2>
+      <ul>
+        <li>2D medieval sandbox RPG in a persistent procedural world</li>
+        <li>Free in the browser and on Windows via <a href="https://jaycee-software.itch.io/hero-after-hero">itch.io</a></li>
+        <li>Hard, with one autosave per world and no undo</li>
+        <li>No account and no ads; saved worlds stay locally on your PC or in your browser's storage</li>
+        <li>English</li>
+        <li>Current builds share lightweight, anonymous milestone data by default to help us improve the game (opt out any time under <strong>Settings → Share playtest data</strong>; full details in our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a>)</li>
+      </ul>
+      <a class="btn btn--primary" href="https://jaycee-software.itch.io/hero-after-hero">Play free on itch.io</a>
+    </aside>
+  </div>
+</section>
 
-Your hero dies, the world remembers, the next hero carries on.
+<section class="section section--elevated" id="screenshots" aria-labelledby="screenshots-title">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow">In the game</span>
+      <h2 id="screenshots-title">Screenshots</h2>
+    </div>
+    <div class="shots shots--landscape">
+      <figure>
+        <img src="{{ '/assets/hero-after-hero/overworld.jpg' | relative_url }}" alt="Winter overworld map of The North Reach showing settlements like Greenburn and Faircombe, roads, realm borders, quarries, mines, bandits and a patrol." width="960" height="540" loading="lazy">
+        <figcaption>A persistent world of settlements, roads, camps, dungeons and patrols across changing seasons.</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/hero-after-hero/battle.jpg' | relative_url }}" alt="Turn-based party battle in snow: three heroes (Edda, Thea Sedge and Merrick Carver) armed with mace, spear and sword facing three green goblins, with turn order above and HP, Vigour and Mana below." width="960" height="540" loading="lazy">
+        <figcaption>Lead your hero and companions through turn-based fights against bandits, goblins and dungeon threats.</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/hero-after-hero/house.jpg' | relative_url }}" alt="House management screen in Ironbrook showing gold, repair options, rent collection from tenants, farming holding room, moving the family in or selling the property." width="960" height="540" loading="lazy">
+        <figcaption>Own houses, fix them up, collect rent, work a holding or move your family in.</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/hero-after-hero/heirs.jpg' | relative_url }}" alt="Succession screen after Edda Wade is killed by a giant spider in Brammoor Dungeon: '1 hero came before you - the world goes on. Who is next?' with three candidate cards including Edda's daughter Rohese Wade inheriting the house and gold." width="960" height="540" loading="lazy">
+        <figcaption>When a hero dies, choose who comes next — an heir inheriting what was built, or a newcomer elsewhere.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="{{ '/assets/hero-after-hero/two_lives_2_after_work.png' | relative_url }}" alt="Pixel-art spring map showing Edda Wade in Ashdale, a small town of red roofs ringed by a grey stone wall." width="640" height="360" loading="lazy">
+        <figcaption>Edda Wade stands in Ashdale, ringed by the stone walls she raised.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="{{ '/assets/hero-after-hero/two_lives_3_succession.png' | relative_url }}" alt="Next-hero choice screen under a dusk skyline: 'Edda Wade built walls in Ashdale.' above an heir in Ashdale, a farmhand and a squire." width="640" height="360" loading="lazy">
+        <figcaption>"Edda Wade built walls in Ashdale." Her daughter is one of three next heroes.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
-<div class="hah-video-wrap">
-  <iframe src="https://www.youtube.com/embed/TQVMC1aKrjM" title="Hero After Hero trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Take up the next life.</h2>
+        <p>Free in the browser and on Windows. No account, no ads.</p>
+      </div>
+      <a class="btn btn--primary" href="https://jaycee-software.itch.io/hero-after-hero">Play Hero After Hero on itch.io</a>
+    </div>
+  </div>
+</section>
 
-You play one person in a world that outlives them. Farm, build, trade or rule. When your hero dies in a fight or of old age, the world carries on and you take up someone else's life elsewhere. What the last hero built, cleared or left behind is still there. Hard, one autosave per world, no undo.
+<section class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">Questions people ask</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is Hero After Hero free?</summary>
+        <div class="faq__a"><p>Yes. It is free in the browser and on Windows on itch.io, with no ads and no account required.</p></div>
+      </details>
+      <details>
+        <summary>Browser or Windows — which should I try?</summary>
+        <div class="faq__a"><p>The browser build is the fastest way to jump in. Use the Windows download for longer sessions and desktop performance.</p></div>
+      </details>
+      <details>
+        <summary>Where are my saves stored?</summary>
+        <div class="faq__a"><p>Worlds and settings are saved locally on your computer or in your browser's local storage. There is one autosave per world and no undo.</p></div>
+      </details>
+      <details>
+        <summary>What data does it collect?</summary>
+        <div class="faq__a"><p>Current builds share anonymous launch, session, error-count and first-milestone events by default so we can see where players get stuck. No names, saves, messages, images or audio are collected. You can turn off <strong>Share playtest data</strong> in Settings at any time to stop sharing and delete unsent events and the local random ID (note that starting the game sends a launch event before you reach Settings). See our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> for full details.</p></div>
+      </details>
+      <details>
+        <summary>Is there a mobile or Steam version?</summary>
+        <div class="faq__a"><p>Not for now. Hero After Hero is available in the browser and on Windows on itch.io.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
 
-<p><a class="hah-play" href="https://jaycee-software.itch.io/hero-after-hero">Play free on itch.io (browser &amp; Windows)</a></p>
-
-## How it plays
-
-- **Start as one person in a living world.** Pick a start in a hamlet, town or city and earn your keep — farm, work a trade, buy a house, hire companions, clear dangers, or run for office.
-- **Leave marks that last.** Buy and repair property, let a house to tenants, take on a farming holding, clear bandits or govern a settlement as mayor or ruler.
-- **Fight when you must.** Turn-based party fights pit your hero and companions against goblins, bandits, spiders and other threats.
-- **When your hero dies, the world goes on.** Death in combat or old age ends that life, not the world. Pick who comes next from candidate starts — an heir inheriting the family house and gold, or a stranger starting fresh in another settlement — and live with what came before.
-
-## The game in short
-
-- 2D medieval sandbox RPG in a persistent procedural world
-- Free in the browser and on Windows via [itch.io](https://jaycee-software.itch.io/hero-after-hero)
-- Hard, with one autosave per world and no undo
-- No account and no ads; saved worlds stay locally on your PC or in your browser's storage
-- English
-- Current builds share lightweight, anonymous milestone data by default to help us improve the game (opt out any time under **Settings → Share playtest data**; full details in our [privacy policy](/privacy-policy))
-
-## Screenshots
-
-<div class="hah-shots">
-  <figure>
-    <img src="{{ '/assets/hero-after-hero/overworld.jpg' | relative_url }}" alt="Winter overworld map of The North Reach showing settlements like Greenburn and Faircombe, roads, realm borders, quarries, mines, bandits and a patrol." width="960" height="540" loading="lazy">
-    <figcaption>A persistent world of settlements, roads, camps, dungeons and patrols across changing seasons.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/hero-after-hero/battle.jpg' | relative_url }}" alt="Turn-based party battle in snow: three heroes (Edda, Thea Sedge and Merrick Carver) armed with mace, spear and sword facing three green goblins, with turn order above and HP, Vigour and Mana below." width="960" height="540" loading="lazy">
-    <figcaption>Lead your hero and companions through turn-based fights against bandits, goblins and dungeon threats.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/hero-after-hero/house.jpg' | relative_url }}" alt="House management screen in Ironbrook showing gold, repair options, rent collection from tenants, farming holding room, moving the family in or selling the property." width="960" height="540" loading="lazy">
-    <figcaption>Own houses, fix them up, collect rent, work a holding or move your family in.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/hero-after-hero/heirs.jpg' | relative_url }}" alt="Succession screen after Edda Wade is killed by a giant spider in Brammoor Dungeon: '1 hero came before you - the world goes on. Who is next?' with three candidate cards including Edda's daughter Rohese Wade inheriting the house and gold." width="960" height="540" loading="lazy">
-    <figcaption>When a hero dies, choose who comes next — an heir inheriting what was built, or a newcomer elsewhere.</figcaption>
-  </figure>
-  <figure>
-    <img class="hah-pixel" src="{{ '/assets/hero-after-hero/two_lives_2_after_work.png' | relative_url }}" alt="Pixel-art spring map showing Edda Wade in Ashdale, a small town of red roofs ringed by a grey stone wall." width="640" height="360" loading="lazy">
-    <figcaption>Edda Wade stands in Ashdale, ringed by the stone walls she raised.</figcaption>
-  </figure>
-  <figure>
-    <img class="hah-pixel" src="{{ '/assets/hero-after-hero/two_lives_3_succession.png' | relative_url }}" alt="Next-hero choice screen under a dusk skyline: 'Edda Wade built walls in Ashdale.' above an heir in Ashdale, a farmhand and a squire." width="640" height="360" loading="lazy">
-    <figcaption>"Edda Wade built walls in Ashdale." Her daughter is one of three next heroes.</figcaption>
-  </figure>
-</div>
-
-<p><a class="hah-play" href="https://jaycee-software.itch.io/hero-after-hero">Play Hero After Hero on itch.io</a></p>
-
-## Questions people ask
-
-### Is Hero After Hero free?
-
-Yes. It is free in the browser and on Windows on itch.io, with no ads and no account required.
-
-### Browser or Windows — which should I try?
-
-The browser build is the fastest way to jump in. Use the Windows download for longer sessions and desktop performance.
-
-### Where are my saves stored?
-
-Worlds and settings are saved locally on your computer or in your browser's local storage. There is one autosave per world and no undo.
-
-### What data does it collect?
-
-Current builds share anonymous launch, session, error-count and first-milestone events by default so we can see where players get stuck. No names, saves, messages, images or audio are collected. You can turn off **Share playtest data** in Settings at any time to stop sharing and delete unsent events and the local random ID (note that starting the game sends a launch event before you reach Settings). See our [privacy policy](/privacy-policy) for full details.
-
-### Is there a mobile or Steam version?
-
-Not for now. Hero After Hero is available in the browser and on Windows on itch.io.
-
-## About us
-
-We are Jay Cee Software, a small indie team making games and apps. Questions or feedback: jayceesoftware.studio@gmail.com. Our [privacy policy](/privacy-policy) and [terms of service](/terms) cover every game and app we publish.
+<section class="section section--elevated section--tight" aria-labelledby="about-title">
+  <div class="container">
+    <h2 id="about-title" class="eyebrow">About us</h2>
+    <p class="about-note">We are Jay Cee Software, a small indie team making games and apps. Questions or feedback: <a href="mailto:jayceesoftware.studio@gmail.com">jayceesoftware.studio@gmail.com</a>. Our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> and <a href="{{ '/terms' | relative_url }}">terms of service</a> cover every game and app we publish.</p>
+  </div>
+</section>
 
 <script type="application/ld+json">
 {

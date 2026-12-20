@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121418">
+    <meta name="color-scheme" content="dark">
+    {%- comment -%}
+      jekyll-seo-tag emits the title, description, canonical URL, Open Graph and
+      Twitter tags, and the site.google_site_verification meta tag from _config.yml.
+      head-custom.html adds the second Search Console token. Keep both.
+    {%- endcomment %}
+    {% seo %}
+    {% include head-custom.html %}
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/brand/favicon-32.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/brand/icon-192.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/assets/brand/icon-192.png' | relative_url }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {% include header.html %}
+    <main id="main" class="site-main">
+      {%- if page.wide %}
+      {{ content }}
+      {%- else %}
+      <div class="container container--narrow">
+        <article class="prose prose--page">
+          {{ content }}
+        </article>
+      </div>
+      {%- endif %}
+    </main>
+    {% include footer.html %}
+  </body>
+</html>

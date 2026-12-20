@@ -1,0 +1,35 @@
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__about">
+      <a class="brand brand--footer" href="{{ '/' | relative_url }}">
+        <img class="brand__mark" src="{{ '/assets/brand/icon-192.png' | relative_url }}" alt="" width="32" height="32">
+        <span class="brand__name">Jay Cee Software</span>
+      </a>
+      <p>{{ site.description }}</p>
+      <p><a class="footer-email" href="mailto:jayceesoftware.studio@gmail.com">jayceesoftware.studio@gmail.com</a></p>
+    </div>
+    <nav class="site-footer__col" aria-label="Site">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="{{ '/#games' | relative_url }}">Games</a></li>
+        <li><a href="{{ '/guild-ledger/' | relative_url }}">Guild Ledger</a></li>
+        <li><a href="{{ '/hero-after-hero/' | relative_url }}">Hero After Hero</a></li>
+        <li><a href="{{ '/privacy-policy' | relative_url }}">Privacy policy</a></li>
+        <li><a href="{{ '/terms' | relative_url }}">Terms of service</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="Channels">
+      <h2>Channels</h2>
+      <ul>
+        <li><a href="https://www.youtube.com/@jayceesoftware" rel="noopener">YouTube</a></li>
+        <li><a href="https://jaycee-software.itch.io" rel="noopener">itch.io</a></li>
+        <li><a href="https://github.com/JayceeSoftware" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.tiktok.com/@jay.cee.software" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.reddit.com/user/Jaycee_Software" rel="noopener">Reddit</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container site-footer__base">
+    <p>&copy; {{ site.time | date: '%Y' }} Jay Cee Software</p>
+  </div>
+</footer>

@@ -1,117 +1,155 @@
 ---
 layout: default
+wide: true
 title: Guild Ledger — run a fantasy adventurers' guild, one week at a time
 description: "Guild Ledger is a free Android guild-management game: hire heroes in the Tavern, pick parties with the odds shown, pass the week, pay the wages, and climb past the rival guilds to first place. Plays offline, portrait, no timers or energy."
 permalink: /guild-ledger/
 image: /assets/guild-ledger/feature-1024x500.png
 ---
 
-<style>
-.gl-video-wrap { position: relative; aspect-ratio: 16 / 9; margin: 1em 0; }
-.gl-video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.gl-play { display: inline-block; padding: 0.65em 1.2em; margin: 0.5em 0 1em; background: #2675c9; color: #fff; border-radius: 6px; text-decoration: none; font-weight: bold; }
-.gl-play:hover, .gl-play:focus { background: #1a5da3; color: #fff; }
-.gl-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1em; margin: 1em 0; }
-.gl-shots figure { margin: 0; }
-.gl-shots img { width: 100%; height: auto; display: block; border-radius: 6px; }
-.gl-shots figcaption { font-size: 0.9em; margin-top: 0.4em; }
-.gl-feature { width: 100%; height: auto; display: block; border-radius: 6px; }
-</style>
+<section class="page-hero">
+  <div class="container page-hero__grid">
+    <div>
+      <span class="pill pill--live">Out now · Android</span>
+      <h1>Guild Ledger</h1>
+      <p class="page-hero__line">Run a fantasy adventurers' guild, one week at a time.</p>
+      <p class="page-hero__desc">Hire heroes in the Tavern, pick the party, read the odds, lead the fight yourself, and climb to First Guild. Free on Google Play, plays offline, no timers or energy.</p>
+      <p class="actions">
+        <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3Dsite">Get Guild Ledger on Google Play</a>
+        <a class="btn btn--ghost" href="#trailer">Watch the trailer</a>
+      </p>
+    </div>
+    <div class="frame">
+      <img src="{{ '/assets/guild-ledger/feature-1024x500.png' | relative_url }}" alt="Guild Ledger feature graphic: four hero portraits beside the words 'Found a guild. Keep it alive. Hire heroes, take contracts, keep the books, outlast the rival guilds.'" width="1024" height="500">
+    </div>
+  </div>
+</section>
 
-# Guild Ledger
+<section class="section" aria-labelledby="how-it-plays">
+  <div class="container split">
+    <div class="prose prose--section">
+      <h2 id="how-it-plays">How it plays</h2>
+      <p>You start with a hall, a little gold and no heroes. Each week you:</p>
+      <ul>
+        <li><strong>Hire at the Tavern.</strong> Heroes arrive with their own stats, traits and desired wage.</li>
+        <li><strong>Read the contracts and pick the party.</strong> Weigh the pay against the journey and the danger. The odds are shown before you send anyone.</li>
+        <li><strong>Pass the week.</strong> See who came back, how much money was made and who got hurt.</li>
+        <li><strong>Pay the wages and keep the books.</strong> Fees, wages, rent, loans and other bills settle in the weekly ledger.</li>
+        <li><strong>Climb past the rival guilds.</strong> Rival guilds work the same land. The goal is first place in the standings — First Guild.</li>
+      </ul>
+      <p>When a job matters, you can lead it yourself on a small turn-based board: move your heroes, pick their strikes and spells, break the captive's chains or hold the gate until the last wave. Or roll the dice and trust the party you sent.</p>
+      <p>Every game has a new map, new towns and new heroes. Heroes can die — except on Relaxed difficulty, where they don't.</p>
+    </div>
+    <aside class="facts" aria-labelledby="in-short">
+      <h2 id="in-short">The game in short</h2>
+      <ul>
+        <li>Turn-based guild management, one week at a time</li>
+        <li>Portrait, phone-first and one-handed</li>
+        <li>Plays offline; no account, and your game is saved on your phone</li>
+        <li>No timers and no energy — play at your own pace</li>
+        <li>A new map, new towns and new heroes every game</li>
+        <li>Heroes can die, except on Relaxed difficulty</li>
+        <li>Three difficulties, from a forgiving Relaxed to a Harsh economy</li>
+        <li>Eight languages: English, Portuguese, Spanish, French, German, Italian, Turkish and Indonesian</li>
+        <li>Free, with a full-screen ad now and then between weeks. No purchases</li>
+      </ul>
+      <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3Dsite">Get it on Google Play</a>
+    </aside>
+  </div>
+</section>
 
-Run a fantasy adventurers' guild, one week at a time.
+<section class="section section--elevated" id="trailer" aria-labelledby="trailer-title">
+  <div class="container container--narrow">
+    <div class="section__head">
+      <span class="eyebrow">Video</span>
+      <h2 id="trailer-title">Trailer</h2>
+    </div>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/9d5zrM4tTwU" title="Guild Ledger trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
 
-<img class="gl-feature" src="{{ '/assets/guild-ledger/feature-1024x500.png' | relative_url }}" alt="Guild Ledger feature graphic: four hero portraits beside the words 'Found a guild. Keep it alive. Hire heroes, take contracts, keep the books, outlast the rival guilds.'" width="1024" height="500">
+<section class="section" aria-labelledby="screenshots-title">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow">In the game</span>
+      <h2 id="screenshots-title">Screenshots</h2>
+    </div>
+    <div class="shots shots--portrait">
+      <figure>
+        <img src="{{ '/assets/guild-ledger/fight.jpg' | relative_url }}" alt="A fight on a turn-based board: a wizard with Fireball, Frost and Lightning spells, reaching a captive held by raiders." width="540" height="960" loading="lazy">
+        <figcaption>Lead the fight yourself on a small turn-based board, or roll the dice and trust the party you sent.</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/guild-ledger/party.jpg' | relative_url }}" alt="Picking a party for a contract: hero suitability numbers and a readiness bar showing 'Very likely · 95%' before sending." width="540" height="960" loading="lazy">
+        <figcaption>Pick the party and read the odds before you send them.</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/guild-ledger/home.jpg' | relative_url }}" alt="The guild home screen: gold, weekly upkeep, who's ready, contracts on the board and who's away." width="540" height="960" loading="lazy">
+        <figcaption>Your guild at a glance: gold, who's ready, who's away and what's on the board this week.</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/guild-ledger/standings.jpg' | relative_url }}" alt="The standings: the guild's rank and renown against the other guilds in the realm." width="540" height="960" loading="lazy">
+        <figcaption>Climb the standings past the rival guilds to first place.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
-Hire heroes in the Tavern, pick the party, read the odds, lead the fight yourself, and climb to First Guild. Free on Google Play, plays offline, no timers or energy.
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Found a guild. Keep it alive.</h2>
+        <p>Free on Google Play. Plays offline, no timers or energy.</p>
+      </div>
+      <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3Dsite">Get Guild Ledger on Google Play</a>
+    </div>
+  </div>
+</section>
 
-<p><a class="gl-play" href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3Dsite">Get Guild Ledger on Google Play</a></p>
+<section class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">Questions people ask</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is Guild Ledger free?</summary>
+        <div class="faq__a"><p>Yes. It is free on Google Play, with a full-screen ad now and then between weeks. There are no purchases.</p></div>
+      </details>
+      <details>
+        <summary>Are there ads or purchases?</summary>
+        <div class="faq__a"><p>There is an occasional full-screen ad between weeks. There are no in-app purchases, and no account is needed.</p></div>
+      </details>
+      <details>
+        <summary>Does it work offline?</summary>
+        <div class="faq__a"><p>Yes. Guild Ledger plays offline, with no account; your game is saved on your phone.</p></div>
+      </details>
+      <details>
+        <summary>Can heroes die?</summary>
+        <div class="faq__a"><p>Yes. Deaths are permanent — except on Relaxed difficulty, where heroes don't die.</p></div>
+      </details>
+      <details>
+        <summary>Which languages does it support?</summary>
+        <div class="faq__a"><p>Eight languages: English, Portuguese, Spanish, French, German, Italian, Turkish and Indonesian.</p></div>
+      </details>
+      <details>
+        <summary>Is there an iPhone version?</summary>
+        <div class="faq__a"><p>Not for now. Guild Ledger is Android only, on Google Play.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
 
-## How it plays
-
-You start with a hall, a little gold and no heroes. Each week you:
-
-- **Hire at the Tavern.** Heroes arrive with their own stats, traits and desired wage.
-- **Read the contracts and pick the party.** Weigh the pay against the journey and the danger. The odds are shown before you send anyone.
-- **Pass the week.** See who came back, how much money was made and who got hurt.
-- **Pay the wages and keep the books.** Fees, wages, rent, loans and other bills settle in the weekly ledger.
-- **Climb past the rival guilds.** Rival guilds work the same land. The goal is first place in the standings — First Guild.
-
-When a job matters, you can lead it yourself on a small turn-based board: move your heroes, pick their strikes and spells, break the captive's chains or hold the gate until the last wave. Or roll the dice and trust the party you sent.
-
-Every game has a new map, new towns and new heroes. Heroes can die — except on Relaxed difficulty, where they don't.
-
-## The game in short
-
-- Turn-based guild management, one week at a time
-- Portrait, phone-first and one-handed
-- Plays offline; no account, and your game is saved on your phone
-- No timers and no energy — play at your own pace
-- A new map, new towns and new heroes every game
-- Heroes can die, except on Relaxed difficulty
-- Three difficulties, from a forgiving Relaxed to a Harsh economy
-- Eight languages: English, Portuguese, Spanish, French, German, Italian, Turkish and Indonesian
-- Free, with a full-screen ad now and then between weeks. No purchases
-
-## Trailer
-
-<div class="gl-video-wrap">
-  <iframe src="https://www.youtube.com/embed/9d5zrM4tTwU" title="Guild Ledger trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-
-## Screenshots
-
-<div class="gl-shots">
-  <figure>
-    <img src="{{ '/assets/guild-ledger/fight.jpg' | relative_url }}" alt="A fight on a turn-based board: a wizard with Fireball, Frost and Lightning spells, reaching a captive held by raiders." width="540" height="960" loading="lazy">
-    <figcaption>Lead the fight yourself on a small turn-based board, or roll the dice and trust the party you sent.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/guild-ledger/party.jpg' | relative_url }}" alt="Picking a party for a contract: hero suitability numbers and a readiness bar showing 'Very likely · 95%' before sending." width="540" height="960" loading="lazy">
-    <figcaption>Pick the party and read the odds before you send them.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/guild-ledger/home.jpg' | relative_url }}" alt="The guild home screen: gold, weekly upkeep, who's ready, contracts on the board and who's away." width="540" height="960" loading="lazy">
-    <figcaption>Your guild at a glance: gold, who's ready, who's away and what's on the board this week.</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/guild-ledger/standings.jpg' | relative_url }}" alt="The standings: the guild's rank and renown against the other guilds in the realm." width="540" height="960" loading="lazy">
-    <figcaption>Climb the standings past the rival guilds to first place.</figcaption>
-  </figure>
-</div>
-
-<p><a class="gl-play" href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3Dsite">Get Guild Ledger on Google Play</a></p>
-
-## Questions people ask
-
-### Is Guild Ledger free?
-
-Yes. It is free on Google Play, with a full-screen ad now and then between weeks. There are no purchases.
-
-### Are there ads or purchases?
-
-There is an occasional full-screen ad between weeks. There are no in-app purchases, and no account is needed.
-
-### Does it work offline?
-
-Yes. Guild Ledger plays offline, with no account; your game is saved on your phone.
-
-### Can heroes die?
-
-Yes. Deaths are permanent — except on Relaxed difficulty, where heroes don't die.
-
-### Which languages does it support?
-
-Eight languages: English, Portuguese, Spanish, French, German, Italian, Turkish and Indonesian.
-
-### Is there an iPhone version?
-
-Not for now. Guild Ledger is Android only, on Google Play.
-
-## About us
-
-We are Jay Cee Software, a small indie team making games and apps. Questions or issues: jayceesoftware.studio@gmail.com. Our [privacy policy](/privacy-policy) and [terms of service](/terms) cover every game and app we publish.
+<section class="section section--elevated section--tight" aria-labelledby="about-title">
+  <div class="container">
+    <h2 id="about-title" class="eyebrow">About us</h2>
+    <p class="about-note">We are Jay Cee Software, a small indie team making games and apps. Questions or issues: <a href="mailto:jayceesoftware.studio@gmail.com">jayceesoftware.studio@gmail.com</a>. Our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> and <a href="{{ '/terms' | relative_url }}">terms of service</a> cover every game and app we publish.</p>
+  </div>
+</section>
 
 <script type="application/ld+json">
 {
