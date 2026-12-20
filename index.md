@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Jay Cee Software
-description: "Indie games and apps from a small team. Out now: Guild Ledger — run a fantasy adventurers' guild, one week at a time (free on Google Play, plays offline, no timers or energy)."
+description: "Indie games and apps from a small team. Guild Ledger: run a fantasy adventurers' guild, one week at a time (free on Google Play, plays offline, no timers or energy). Hero After Hero: your hero dies, the world remembers, the next hero carries on (free in the browser and on Windows)."
 ---
 
 # Jay Cee Software
