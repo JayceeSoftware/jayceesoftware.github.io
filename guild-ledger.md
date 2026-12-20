@@ -111,7 +111,7 @@ Not for now. Guild Ledger is Android only, on Google Play.
 
 ## About us
 
-We are Jay Cee Software, a small indie team making games for Android. Questions or issues: jayceesoftware.studio@gmail.com. Our [privacy policy](/privacy-policy) and [terms of service](/terms) cover every app we publish.
+We are Jay Cee Software, a small indie team making games and apps. Questions or issues: jayceesoftware.studio@gmail.com. Our [privacy policy](/privacy-policy) and [terms of service](/terms) cover every game and app we publish.
 
 <script type="application/ld+json">
 {

@@ -1,26 +1,26 @@
 ---
 layout: default
 title: Privacy Policy
-description: "How Jay Cee Software's Android apps handle information: no accounts, your saved game stays on your device, and what the ad-supported editions share with Google (AdMob ads, and analytics only if you switch it on)."
+description: "How Jay Cee Software's games and apps handle information across Android, Windows and the web: no accounts, saves stay on your device, and exact disclosures per title."
 ---
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 18 December 2026_
+_Last updated: 20 December 2026_
 
-Jay Cee Software publishes apps and games for Android. This policy covers all of them. The first part states the rules every app follows; the second part says, app by app, exactly what each one does with information about you, because that is where the differences are. If an app you installed is not listed below, it is not ours.
+Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. The first part states the defaults every title follows; the second part says, title by title, exactly what each one does with information about you, including any network access, telemetry or permissions. If a game or app is not listed below, it is not ours.
 
-## The rules every app follows
+## The defaults every title follows
 
-- **No accounts.** Our apps do not ask you to sign up or sign in, and do not ask for your name, email address or any other personal information.
-- **Your data stays on your device.** Anything an app saves (progress, settings) is written to the app's private storage on your device. We do not upload, synchronise or back it up, and uninstalling the app deletes it.
-- **No permissions we don't need.** Our apps do not use your contacts, location, camera, microphone or files. If an app needs network access, its section below says why.
-- **No selling of data.** We do not sell or rent information about you, and we do not collect anything beyond what each app's section states.
-- **Third parties, named.** Where an app includes a third party's software that handles data (for example an advertising network), its section names the party, lists what it may collect and links to that party's own policy.
+- **No accounts.** Our games and apps do not ask you to sign up or sign in, and do not ask for your name, email address or any other personal information.
+- **Your saves stay on your device.** Anything a game or app saves (progress, settings) is stored locally on your device or in your browser's local storage. We do not upload, synchronise or back up your saves, and uninstalling the app or clearing browser storage deletes them.
+- **No permissions we don't need.** By default, our games and apps do not request contacts, location, camera, microphone or file access. If a specific title needs network access, telemetry or a device permission, its section below says exactly why.
+- **No selling of data.** We do not sell or rent information about you, and we do not collect anything beyond what each title's section states.
+- **Third parties, named.** Where a title includes third-party software or services that handle data (for example an advertising network), its section names the party, lists what it may collect and links to that party's own policy.
 
-## Apps covered
+## Games and apps covered
 
-### Guild Ledger (free edition, with ads)
+### Guild Ledger (free edition, with ads — Android)
 
 Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound, portrait style) stay on your device as described above.
 
@@ -46,18 +46,32 @@ This information is sent to Google and used for advertising, including — where
 
 We never send your name, your saved game, a user ID or anything you type. We use these statistics only to understand and improve the game, never for advertising. Analytics data is not used to personalise ads or shared with advertisers. Google processes it for us under the Google Analytics terms, encrypts it in transit and keeps it for at most 14 months. Google's description of how it uses data: [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
 
-### Guild Ledger Premium (paid edition)
+### Guild Ledger Premium (paid edition — Android)
 
 The same game without advertising or analytics. It contains no advertising or analytics SDK, requests no network permission, and collects, stores or shares **no** personal information at all. Your purchase is handled by Google Play under Google's terms and privacy policy; we receive no personal details from it.
 
+### Hero After Hero (browser and Windows)
+
+Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Your worlds and settings are saved locally on your computer or in your browser's local storage.
+
+**Anonymous telemetry (on by default in current builds; opt-out in Settings).** Current builds share lightweight telemetry with our own feedback server (hosted on Cloudflare Workers) so we can measure launches, crashes and where players get stuck. In **Settings**, turn off **Share playtest data** at any time to stop sharing and delete unsent events and the random ID on your device. Note that starting the game sends a launch event before you reach Settings.
+
+When data sharing is on, the game sends:
+
+- random **install and session IDs** to count return visits (not linked to any account or personal identity);
+- **build and platform** (such as browser or Windows), event times, play time and error count;
+- **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
+
+These events contain no names, saved games, messages, images, audio or error text. We delete raw events after analysing them. If you separately choose to submit written feedback, that feedback is handled only to improve the game. Hero After Hero contains no ads or advertising SDKs.
+
 ## Children
 
-Our apps are not directed at children under 13, and we do not knowingly collect information from them. If you are a parent and believe a child has used one of our apps, uninstalling it removes everything stored on the device; where an app shows ads, the advertising ID can be reset in Android's settings.
+Our games and apps are not directed at children under 13, and we do not knowingly collect information from them. If you are a parent and believe a child has used one of our titles, uninstalling it (or clearing browser storage for a web build) removes everything stored on the device; where an app shows ads, the advertising ID can be reset in Android's settings.
 
 ## Your rights
 
-Because our apps hold no personal information about you, there is nothing for us to access, correct or delete on request; what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the app's section above. Optional analytics is tied only to a random app instance ID that we cannot link to you: switching Analytics off stops further collection, and uninstalling the app discards that ID. If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
+Because our games and apps hold no personal information about you, there is nothing for us to access, correct or delete on request; what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the title's section above. Optional analytics in Guild Ledger is tied only to a random app instance ID that we cannot link to you: switching Analytics off stops further collection, and uninstalling the app discards that ID. Anonymous telemetry in Hero After Hero is tied only to a random install ID: turning off **Share playtest data** in Settings stops sharing and deletes the local ID and unsent events. If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
 
 ## Changes
 
-If an app starts collecting something this policy doesn't describe, or a new app is published, this page is updated before that version is released, with the date above changed.
+If a title starts collecting something this policy doesn't describe, or a new game, app or external playtest is published, this page is updated before that version is released, with the date above changed.
