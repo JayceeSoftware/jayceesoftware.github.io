@@ -50,19 +50,19 @@ We never send your name, your saved game, a user ID or anything you type. We use
 
 The same game without advertising or analytics. It contains no advertising or analytics SDK, requests no network permission, and collects, stores or shares **no** personal information at all. Your purchase is handled by Google Play under Google's terms and privacy policy; we receive no personal details from it.
 
-### Hero After Hero (playtest — browser and Windows)
+### Hero After Hero (browser and Windows)
 
 Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Your worlds and settings are saved locally on your computer or in your browser's local storage.
 
-**Playtest data (on by default in playtest builds; opt-out in Settings).** Playtest builds share lightweight playtest telemetry with our own feedback server (hosted on Cloudflare Workers) so we can measure launches, crashes and where testers get stuck. In **Settings**, turn off **Share playtest data** at any time to stop sharing and delete unsent events and the random ID on your device. Note that starting the game sends a launch event before you reach Settings.
+**Anonymous telemetry (on by default in current builds; opt-out in Settings).** Current builds share lightweight telemetry with our own feedback server (hosted on Cloudflare Workers) so we can measure launches, crashes and where players get stuck. In **Settings**, turn off **Share playtest data** at any time to stop sharing and delete unsent events and the random ID on your device. Note that starting the game sends a launch event before you reach Settings.
 
-When playtest data sharing is on, the game sends:
+When data sharing is on, the game sends:
 
 - random **install and session IDs** to count return visits (not linked to any account or personal identity);
 - **build and platform** (such as browser or Windows), event times, play time and error count;
 - **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
 
-These events contain no names, saved games, messages, images, audio or error text. We delete raw events after analysing the first-life playtest. If you separately choose to submit written feedback or a tester form, that feedback is handled only to improve the game. Hero After Hero playtest builds contain no ads or advertising SDKs.
+These events contain no names, saved games, messages, images, audio or error text. We delete raw events after analysing them. If you separately choose to submit written feedback, that feedback is handled only to improve the game. Hero After Hero contains no ads or advertising SDKs.
 
 ## Children
 
@@ -70,7 +70,7 @@ Our games and apps are not directed at children under 13, and we do not knowingl
 
 ## Your rights
 
-Because our games and apps hold no personal information about you, there is nothing for us to access, correct or delete on request; what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the title's section above. Optional analytics in Guild Ledger is tied only to a random app instance ID that we cannot link to you: switching Analytics off stops further collection, and uninstalling the app discards that ID. Playtest telemetry in Hero After Hero is tied only to a random install ID: turning off **Share playtest data** in Settings stops sharing and deletes the local ID and unsent events. If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
+Because our games and apps hold no personal information about you, there is nothing for us to access, correct or delete on request; what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the title's section above. Optional analytics in Guild Ledger is tied only to a random app instance ID that we cannot link to you: switching Analytics off stops further collection, and uninstalling the app discards that ID. Anonymous telemetry in Hero After Hero is tied only to a random install ID: turning off **Share playtest data** in Settings stops sharing and deletes the local ID and unsent events. If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
 
 ## Changes
 

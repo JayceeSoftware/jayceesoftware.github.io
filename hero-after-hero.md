@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Hero After Hero — your hero dies, the world remembers, the next hero carries on
-description: "Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Farm, build, trade or rule; when your hero dies, the world carries on and you take up someone else's life. Free playtest in the browser and on Windows via itch.io."
+description: "Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Farm, build, trade or rule; when your hero dies, the world carries on and you take up someone else's life. Free in the browser and on Windows via itch.io."
 permalink: /hero-after-hero/
 image: /assets/hero-after-hero/overworld.jpg
 ---
@@ -24,7 +24,7 @@ Your hero dies, the world remembers, the next hero carries on.
 
 You play one person in a world that outlives them. Farm, build, trade or rule. When your hero dies in a fight or of old age, the world carries on and you take up someone else's life elsewhere. What the last hero built, cleared or left behind is still there. Hard, one autosave per world, no undo.
 
-<p><a class="hah-play" href="https://jaycee-software.itch.io/hero-after-hero">Play the free playtest on itch.io (browser &amp; Windows)</a></p>
+<p><a class="hah-play" href="https://jaycee-software.itch.io/hero-after-hero">Play free on itch.io (browser &amp; Windows)</a></p>
 
 ## How it plays
 
@@ -33,14 +33,14 @@ You play one person in a world that outlives them. Farm, build, trade or rule. W
 - **Fight when you must.** Turn-based party fights pit your hero and companions against goblins, bandits, spiders and other threats.
 - **When your hero dies, the world goes on.** Death in combat or old age ends that life, not the world. Pick who comes next from candidate starts — an heir inheriting the family house and gold, or a stranger starting fresh in another settlement — and live with what came before.
 
-## The playtest in short
+## The game in short
 
 - 2D medieval sandbox RPG in a persistent procedural world
-- Free playtest in the browser and on Windows via [itch.io](https://jaycee-software.itch.io/hero-after-hero)
+- Free in the browser and on Windows via [itch.io](https://jaycee-software.itch.io/hero-after-hero)
 - Hard, with one autosave per world and no undo
 - No account and no ads; saved worlds stay locally on your PC or in your browser's storage
 - English
-- Playtest builds share lightweight, anonymous milestone data by default (opt out any time under **Settings → Share playtest data**; full details in our [privacy policy](/privacy-policy))
+- Current builds share lightweight, anonymous milestone data by default to help us improve the game (opt out any time under **Settings → Share playtest data**; full details in our [privacy policy](/privacy-policy))
 
 ## Screenshots
 
@@ -69,34 +69,34 @@ You play one person in a world that outlives them. Farm, build, trade or rule. W
 
 ### Is Hero After Hero free?
 
-The current playtest on itch.io is free in the browser and on Windows, with no ads and no account required.
+Yes. It is free in the browser and on Windows on itch.io, with no ads and no account required.
 
 ### Browser or Windows — which should I try?
 
-The browser build is the fastest way to try a 15-minute session. Use the Windows download for longer sessions and desktop performance.
+The browser build is the fastest way to jump in. Use the Windows download for longer sessions and desktop performance.
 
 ### Where are my saves stored?
 
 Worlds and settings are saved locally on your computer or in your browser's local storage. There is one autosave per world and no undo.
 
-### What data does the playtest collect?
+### What data does it collect?
 
-Playtest builds share anonymous launch, session, error-count and first-milestone events by default so we can see where testers get stuck. No names, saves, messages, images or audio are collected. You can turn off **Share playtest data** in Settings at any time to stop sharing and delete unsent events and the local random ID (note that starting the game sends a launch event before you reach Settings). See our [privacy policy](/privacy-policy) for full details.
+Current builds share anonymous launch, session, error-count and first-milestone events by default so we can see where players get stuck. No names, saves, messages, images or audio are collected. You can turn off **Share playtest data** in Settings at any time to stop sharing and delete unsent events and the local random ID (note that starting the game sends a launch event before you reach Settings). See our [privacy policy](/privacy-policy) for full details.
 
 ### Is there a mobile or Steam version?
 
-Not for now. The current playtest targets browser and Windows on itch.io; future platforms and release plans will be decided after playtesting.
+Not for now. Hero After Hero is available in the browser and on Windows on itch.io.
 
 ## About us
 
-We are Jay Cee Software, a small indie team making games and apps. Questions or playtest notes: jayceesoftware.studio@gmail.com. Our [privacy policy](/privacy-policy) and [terms of service](/terms) cover every game and app we publish.
+We are Jay Cee Software, a small indie team making games and apps. Questions or feedback: jayceesoftware.studio@gmail.com. Our [privacy policy](/privacy-policy) and [terms of service](/terms) cover every game and app we publish.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": ["VideoGame", "SoftwareApplication"],
   "name": "Hero After Hero",
-  "description": "2D medieval sandbox RPG in a persistent world. Play one person at a time — farm, build, trade or rule. When your hero dies, the world carries on and you take up someone else's life elsewhere. Free playtest in the browser and on Windows via itch.io.",
+  "description": "2D medieval sandbox RPG in a persistent world. Play one person at a time — farm, build, trade or rule. When your hero dies, the world carries on and you take up someone else's life elsewhere. Free in the browser and on Windows via itch.io.",
   "operatingSystem": "Windows, Web Browser",
   "applicationCategory": "GameApplication",
   "offers": {
