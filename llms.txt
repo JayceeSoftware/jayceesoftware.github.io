@@ -1,0 +1,9 @@
+# Jay Cee Software
+
+> Indie games for Android from a small team.
+
+- [Guild Ledger](https://jayceesoftware.com/guild-ledger/): run a fantasy adventurers' guild, one week at a time. Hire heroes, read the odds, pay the wages, outlast the rival guilds. Free on Google Play, plays offline, portrait, no timers or energy, no purchases.
+- [Guild Ledger on Google Play](https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dwebsite%26utm_medium%3Dpage%26utm_campaign%3Dsite)
+- [Guild Ledger trailer](https://www.youtube.com/watch?v=9d5zrM4tTwU)
+- [Privacy policy](https://jayceesoftware.com/privacy-policy)
+- [Terms of service](https://jayceesoftware.com/terms)

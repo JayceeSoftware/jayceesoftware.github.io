@@ -3,3 +3,6 @@ description: Apps and games for Android
 url: https://jayceesoftware.com
 theme: jekyll-theme-minimal
 google_site_verification: yFldGv33XiOqhAPtg6iAoxm69NlxLpMHIiQ7Z28iPlI
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
