@@ -91,7 +91,7 @@ Yes. It is free on Google Play, with a full-screen ad now and then between weeks
 
 ### Are there ads or purchases?
 
-There is an occasional full-screen ad between weeks in the free game. There are no in-app purchases, and no account is needed.
+There is an occasional full-screen ad between weeks. There are no in-app purchases, and no account is needed.
 
 ### Does it work offline?
 
