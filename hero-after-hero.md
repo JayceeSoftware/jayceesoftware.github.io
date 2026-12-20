@@ -15,7 +15,7 @@ image: /assets/hero-after-hero/overworld.jpg
 .hah-shots figcaption { font-size: 0.9em; margin-top: 0.4em; }
 .hah-hero { width: 100%; height: auto; display: block; border-radius: 6px; margin: 1em 0; }
 .hah-video-wrap { position: relative; aspect-ratio: 16 / 9; margin: 1em 0; }
-.hah-video-wrap video { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 6px; background: #111; image-rendering: pixelated; }
+.hah-video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 6px; }
 .hah-shots img.hah-pixel { image-rendering: pixelated; }
 </style>
 
@@ -23,12 +23,8 @@ image: /assets/hero-after-hero/overworld.jpg
 
 Your hero dies, the world remembers, the next hero carries on.
 
-<!-- Swap this video for the YouTube iframe (TQVMC1aKrjM) once the trailer is public. -->
 <div class="hah-video-wrap">
-  <video controls playsinline preload="metadata" poster="{{ '/assets/hero-after-hero/poster.png' | relative_url }}" aria-label="Hero After Hero trailer: a living medieval world, raising walls around Westdale, turn-based party combat, a magistrate tax order, death and succession, and the next hero standing inside those walls twenty years later.">
-    <source src="{{ '/assets/hero-after-hero/trailer.mp4' | relative_url }}" type="video/mp4">
-    <a href="{{ '/assets/hero-after-hero/trailer.mp4' | relative_url }}">Watch the trailer (MP4)</a>
-  </video>
+  <iframe src="https://www.youtube.com/embed/TQVMC1aKrjM" title="Hero After Hero trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 You play one person in a world that outlives them. Farm, build, trade or rule. When your hero dies in a fight or of old age, the world carries on and you take up someone else's life elsewhere. What the last hero built, cleared or left behind is still there. Hard, one autosave per world, no undo.
@@ -134,7 +130,8 @@ We are Jay Cee Software, a small indie team making games and apps. Questions or 
     "url": "https://jayceesoftware.com/"
   },
   "sameAs": [
-    "https://jaycee-software.itch.io/hero-after-hero"
+    "https://jaycee-software.itch.io/hero-after-hero",
+    "https://www.youtube.com/watch?v=TQVMC1aKrjM"
   ],
   "inLanguage": ["en"]
 }
