@@ -138,6 +138,7 @@ image: /assets/brand/og-card-1200x630.png
       <li><a class="channel" href="https://jaycee-software.itch.io" rel="noopener"><span class="channel__name">itch.io</span><span class="channel__handle">jaycee-software</span></a></li>
       <li><a class="channel" href="https://github.com/JayceeSoftware" rel="noopener"><span class="channel__name">GitHub</span><span class="channel__handle">JayceeSoftware</span></a></li>
       <li><a class="channel" href="https://www.tiktok.com/@jay.cee.software" rel="noopener"><span class="channel__name">TikTok</span><span class="channel__handle">@jay.cee.software</span></a></li>
+      <li><a class="channel" href="https://www.instagram.com/jay.cee.software/" rel="noopener"><span class="channel__name">Instagram</span><span class="channel__handle">@jay.cee.software</span></a></li>
       <li><a class="channel" href="https://www.reddit.com/user/Jaycee_Software" rel="noopener"><span class="channel__name">Reddit</span><span class="channel__handle">u/Jaycee_Software</span></a></li>
     </ul>
   </div>
@@ -157,6 +158,7 @@ image: /assets/brand/og-card-1200x630.png
     "https://jaycee-software.itch.io",
     "https://github.com/JayceeSoftware",
     "https://www.tiktok.com/@jay.cee.software",
+    "https://www.instagram.com/jay.cee.software/",
     "https://www.reddit.com/user/Jaycee_Software"
   ]
 }
