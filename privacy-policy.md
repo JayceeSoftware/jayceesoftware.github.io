@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 20 December 2026_
+_Last updated: 21 December 2026_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. The first part states the defaults every title follows; the second part says, title by title, exactly what each one does with information about you, including any network access, telemetry or permissions. If a game or app is not listed below, it is not ours.
 
@@ -22,7 +22,7 @@ Jay Cee Software publishes indie games and apps across Android, Windows and the 
 
 ### Guild Ledger (free edition, with ads — Android)
 
-Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound, portrait style) stay on your device as described above.
+Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound) stay on your device as described above.
 
 The free edition shows a full-screen advertisement now and then between game weeks. Ads are served by **Google AdMob**, a service of Google LLC. To serve and measure ads, the AdMob SDK may collect:
 
@@ -63,6 +63,17 @@ When data sharing is on, the game sends:
 - **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
 
 These events contain no names, saved games, messages, images, audio or error text. We delete raw events after analysing them. If you separately choose to submit written feedback, that feedback is handled only to improve the game. Hero After Hero contains no ads or advertising SDKs.
+
+### myTrails (web app / PWA, private playtest)
+
+myTrails is a hiking trail finder for Portugal and Spain. It is a static web app (a PWA) hosted on the Jay Cee Software studio Cloudflare account. There are **no accounts** and no sign-in: the app URL is shared directly with the testers taking part. Your saved settings and the app's offline cache stay on your device.
+
+- **Location is optional and stays on your device.** The app can sort routes by "near me" if you allow location access; that location is used on the device to find nearby routes and is not stored on our servers. You can use the app without granting location access by choosing a point on the map instead.
+- **Live conditions come from public sources.** The conditions panel fetches fire-risk, weather and active-fire data from public providers (IPMA, Fogos.pt and, later, AEMET). Some of these requests may go through a small Cloudflare Worker that we run, so that providers which do not allow direct browser requests can be read. This is a technical relay for the data request; it is not used to track you. Fire data is advisory and should not be the sole basis for safety decisions.
+- **Optional feedback.** A **Feedback** button is always available. If you choose to send a report, it goes to our own feedback inbox via the `playtest-feedback` Worker (also hosted on the studio Cloudflare account). A report includes the app build, current screen, selected route and filters, and your phone's operating system. **Your location is included only if you tick that option, and then only rounded.** Reports queue on your device while offline and upload later. The feedback form also has an optional "Hold to talk" button: if you use it, the browser asks once for microphone permission and the voice note is uploaded only to that same feedback inbox. You never have to send feedback to use the app.
+- **Offline use.** Once the app and a route have been loaded while online, the app shell, cached catalogue files and viewed route details work offline. Live conditions and map tiles need a connection or a cached copy.
+
+The app contains no advertising or third-party analytics SDKs, and we do not sell or rent any information about you.
 
 ## Children
 
