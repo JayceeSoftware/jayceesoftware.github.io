@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 21 December 2026_
+_Last updated: 22 December 2026_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. The first part states the defaults every title follows; the second part says, title by title, exactly what each one does with information about you, including any network access, telemetry or permissions. If a game or app is not listed below, it is not ours.
 
@@ -60,7 +60,7 @@ When data sharing is on, the game sends:
 
 - random **install and session IDs** to count return visits (not linked to any account or personal identity);
 - **build and platform** (such as browser or Windows), event times, play time and error count;
-- **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
+- **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, taking a contract, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
 
 These events contain no names, saved games, messages, images, audio or error text. We delete raw events after analysing them. If you separately choose to submit written feedback, that feedback is handled only to improve the game. Hero After Hero contains no ads or advertising SDKs.
 
