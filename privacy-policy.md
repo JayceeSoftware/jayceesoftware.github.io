@@ -54,9 +54,11 @@ The same game without advertising or analytics. It contains no advertising or an
 
 Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Your worlds and settings are saved locally on your computer or in your browser's local storage.
 
-**Anonymous telemetry (on by default in current builds; opt-out in Settings).** Current builds share lightweight telemetry with our own feedback server (hosted on Cloudflare Workers) so we can measure launches, crashes and where players get stuck. In **Settings**, turn off **Share playtest data** at any time to stop sharing and delete unsent events and the random ID on your device. Note that starting the game sends a launch event before you reach Settings.
+**Anonymous telemetry (only if you say yes).** The first time you enter a world, the game asks whether you want to share play data. Nothing is collected or sent unless you say yes, and the game plays the same either way. If you say yes, it goes to our own feedback server (hosted on Cloudflare Workers) so we can see launches, error counts and where players get stuck. In **Settings**, turn off **Share playtest data** at any time to stop sharing and delete unsent events and the random ID on your device.
 
-When data sharing is on, the game sends:
+Builds released before 24 December 2026 shared this data by default. If you played one, the game deletes that build's random ID and unsent events from your device, then asks you too. If you had already turned sharing off, it stays off.
+
+If you say yes, the game sends:
 
 - random **install and session IDs** to count return visits (not linked to any account or personal identity);
 - **build and platform** (such as browser or Windows), event times, play time and error count;

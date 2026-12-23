@@ -32,7 +32,7 @@ Progress is stored locally on your device (or in your browser's local storage fo
 
 ## Updates, playtests and availability
 
-We may update, change or discontinue a game or app at any time. Store platforms such as Google Play may install updates automatically according to your device settings. Playtest builds are early versions that may change substantially, reset saves, or collect opt-out playtest telemetry as described in the [privacy policy](privacy-policy). We do not promise that any title will stay available, run on every device or browser, or keep every feature.
+We may update, change or discontinue a game or app at any time. Store platforms such as Google Play may install updates automatically according to your device settings. Playtest builds are early versions that may change substantially, reset saves, or collect playtest telemetry as described in the [privacy policy](privacy-policy). We do not promise that any title will stay available, run on every device or browser, or keep every feature.
 
 ## No warranty, and limits on liability
 

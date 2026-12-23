@@ -44,7 +44,7 @@ image: /assets/hero-after-hero/overworld.jpg
         <li>Hard, with one autosave per world and no undo</li>
         <li>No account and no ads; saved worlds stay locally on your PC or in your browser's storage</li>
         <li>English</li>
-        <li>Current builds share lightweight, anonymous milestone data by default to help us improve the game (opt out any time under <strong>Settings → Share playtest data</strong>; full details in our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a>)</li>
+        <li>The game asks once whether you want to share anonymous play data to help us improve it, and collects nothing unless you say yes (change it any time under <strong>Settings → Share playtest data</strong>; full details in our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a>)</li>
       </ul>
       <a class="btn btn--primary" href="https://jaycee-software.itch.io/hero-after-hero">Play free on itch.io</a>
     </aside>
@@ -119,7 +119,7 @@ image: /assets/hero-after-hero/overworld.jpg
       </details>
       <details>
         <summary>What data does it collect?</summary>
-        <div class="faq__a"><p>Current builds share anonymous launch, session, error-count and first-milestone events by default so we can see where players get stuck. No names, saves, messages, images or audio are collected. You can turn off <strong>Share playtest data</strong> in Settings at any time to stop sharing and delete unsent events and the local random ID (note that starting the game sends a launch event before you reach Settings). See our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> for full details.</p></div>
+        <div class="faq__a"><p>Only if you say yes. The first time you enter a world, the game asks whether you want to share anonymous launch, session, error-count and first-milestone events, so we can see where players get stuck. No names, saves, messages, images or audio are collected. You can turn off <strong>Share playtest data</strong> in Settings at any time to stop sharing and delete unsent events and the local random ID. See our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> for full details.</p></div>
       </details>
       <details>
         <summary>Is there a mobile or Steam version?</summary>
