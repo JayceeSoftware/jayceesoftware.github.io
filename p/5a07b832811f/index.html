@@ -1,0 +1,53 @@
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Página privada</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{height:100%}
+body{margin:0;display:grid;place-content:center;gap:18px;justify-items:center;text-align:center;padding:24px;box-sizing:border-box;background:#12343b;color:#fff3df;font:18px/1.5 system-ui,sans-serif}
+p{margin:0;max-width:30em}
+progress{width:min(70vw,260px);height:8px;accent-color:#ffc46b}
+</style>
+</head>
+<body>
+<p id="msg">A abrir…</p>
+<progress id="bar" max="1" value="0"></progress>
+<script>
+(async()=>{
+  const say=t=>{document.getElementById('msg').textContent=t;document.getElementById('bar').hidden=true};
+  const raw=location.hash.slice(1);
+  if(!/^[\w-]{22}$/.test(raw))return say('Esta página é privada. Abram-na com o link completo que receberam.');
+  let buf;
+  try{
+    const r=await fetch('data.bin');if(!r.ok)throw 0;
+    const total=+r.headers.get('content-length')||0,rd=r.body.getReader(),parts=[];let n=0;
+    for(;;){const x=await rd.read();if(x.done)break;parts.push(x.value);n+=x.value.length;if(total)document.getElementById('bar').value=n/total}
+    buf=new Uint8Array(await new Blob(parts).arrayBuffer());
+  }catch(e){return say('Não foi possível carregar a página. Verifiquem a ligação e tentem outra vez.')}
+  let plain;
+  try{
+    const k=Uint8Array.from(atob(raw.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+    const key=await crypto.subtle.importKey('raw',k,'AES-GCM',false,['decrypt']);
+    plain=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.subarray(0,12)},key,buf.subarray(12)));
+  }catch(e){return say('Este link não está completo. Copiem-no outra vez, até ao fim.')}
+  const hl=new DataView(plain.buffer).getUint32(0),head=JSON.parse(new TextDecoder().decode(plain.subarray(4,4+hl)));
+  let at=4+hl,html='';const urls=[];
+  for(const f of head.files){
+    const b=plain.subarray(at,at+f.size);at+=f.size;
+    if(f.name===head.main)html=new TextDecoder().decode(b);
+    else urls.push([f.name,URL.createObjectURL(new Blob([b],{type:f.type}))]);
+  }
+  for(const [n,u] of urls)html=html.split('"'+n+'"').join('"'+u+'"');
+  document.open();document.write(html);document.close();
+})();
+</script>
+</body>
+</html>
