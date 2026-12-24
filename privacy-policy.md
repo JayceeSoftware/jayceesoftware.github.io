@@ -6,14 +6,14 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 22 December 2026_
+_Last updated: 24 December 2026_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. The first part states the defaults every title follows; the second part says, title by title, exactly what each one does with information about you, including any network access, telemetry or permissions. If a game or app is not listed below, it is not ours.
 
 ## The defaults every title follows
 
 - **No accounts.** Our games and apps do not ask you to sign up or sign in, and do not ask for your name, email address or any other personal information.
-- **Your saves stay on your device.** Anything a game or app saves (progress, settings) is stored locally on your device or in your browser's local storage. We do not upload, synchronise or back up your saves, and uninstalling the app or clearing browser storage deletes them.
+- **Your saves stay on your device.** Anything a game or app saves (progress, settings) is stored locally on your device or in your browser's local storage. We do not upload, synchronise or back up your saves, and uninstalling the app or clearing browser storage deletes them. The one exception is a feedback report you choose to send, where a title's section below says the report includes your save.
 - **No permissions we don't need.** By default, our games and apps do not request contacts, location, camera, microphone or file access. If a specific title needs network access, telemetry or a device permission, its section below says exactly why.
 - **No selling of data.** We do not sell or rent information about you, and we do not collect anything beyond what each title's section states.
 - **Third parties, named.** Where a title includes third-party software or services that handle data (for example an advertising network), its section names the party, lists what it may collect and links to that party's own policy.
@@ -36,7 +36,7 @@ This information is sent to Google and used for advertising, including — where
 
 **Consent.** If you are in the European Economic Area, the United Kingdom, Switzerland or a US state with an applicable privacy law, the game asks for your choices the first time it runs, using Google's consent framework, and shows only non-personalised ads unless you consent to more. You can review or change those choices at any time under **Settings → Ads → Ad privacy options** in the game.
 
-**Optional analytics (off unless you turn it on).** Versions of the free edition that have an **Analytics** switch under **Settings** can, if you switch it on, send usage statistics to **Google Analytics for Firebase**, a service of Google LLC, so we can see how many players return and where they stop playing. It is off until you choose otherwise, it is a separate choice from the ad consent above, and switching it off again stops collection straight away. When it is on, Firebase may collect:
+**Optional analytics (only if you say yes).** The free edition can send usage statistics to **Google Analytics for Firebase**, a service of Google LLC, so we can see how many players return and where they stop playing. It is off until you say yes. Newer versions ask you once, after a week in the game that went well; in any version that has it, you can change your mind with the **Analytics** switch under **Settings**. The game plays the same either way, and this is a separate choice from the ad consent above. Switching it off stops collection straight away and clears the ID and any statistics still waiting on your device. When it is on, Firebase may collect:
 
 - a random **app instance ID** created for this installation (not your advertising ID, which the game tells Firebase not to collect, and not linked to any account);
 - **sessions**: when the game is opened and for how long;
@@ -62,7 +62,17 @@ When data sharing is on, the game sends:
 - **build and platform** (such as browser or Windows), event times, play time and error count;
 - **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, taking a contract, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
 
-These events contain no names, saved games, messages, images, audio or error text. We delete raw events after analysing them. If you separately choose to submit written feedback, that feedback is handled only to improve the game. Hero After Hero contains no ads or advertising SDKs.
+These events contain no names, saved games, messages, images, audio or error text. We delete them from our server within 90 days.
+
+**Feedback reports (only when you send one).** Some builds have a feedback button and shortcut keys (F7, F8 and F9). Nothing is sent until you use them. A report goes to the same server and includes:
+
+- anything you **write or record** (holding F8 or the button records a voice note; in the browser, you are asked for microphone access first);
+- a **screenshot** of the game, and a copy of **the world you are playing**, so we can see and replay what happened;
+- **technical details**: the build, your device model, operating system, screen size and language, the game's recent log, and your last few key presses and clicks in the game.
+
+Pressing F9 or double-tapping the button sends a report straight away. F7 starts and stops a longer recording, sent in parts as you play, with screenshots, key presses, clicks and, if a microphone is available, your voice. We use reports only to improve the game, and delete them after we have dealt with them.
+
+Hero After Hero contains no ads or advertising SDKs.
 
 ### myTrails (web app / PWA, private playtest)
 
@@ -81,7 +91,14 @@ Our games and apps are not directed at children under 13, and we do not knowingl
 
 ## Your rights
 
-Because our games and apps hold no personal information about you, there is nothing for us to access, correct or delete on request; what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the title's section above. Optional analytics in Guild Ledger is tied only to a random app instance ID that we cannot link to you: switching Analytics off stops further collection, and uninstalling the app discards that ID. Anonymous telemetry in Hero After Hero is tied only to a random install ID: turning off **Share playtest data** in Settings stops sharing and deletes the local ID and unsent events. If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
+Our games and apps never ask who you are, and the play data described above is tied only to a random ID that we cannot link to you. That means we cannot find one person's play data to show, correct or delete it. You stay in control in these ways:
+
+- **Guild Ledger analytics:** switch **Analytics** off in Settings. Collection stops, and the ID on your device is discarded.
+- **Hero After Hero play data:** turn **Share playtest data** off in Settings. Sharing stops, and the random ID and unsent events are deleted from your device. Events already sent are deleted within 90 days.
+- **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
+- **Ads:** what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the title's section above.
+
+If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
 
 ## Changes
 
