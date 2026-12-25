@@ -65,7 +65,7 @@ image: /assets/guild-ledger/feature-1024x500.png
       <h2 id="trailer-title">Trailer</h2>
     </div>
     <div class="video">
-      <iframe src="https://www.youtube.com/embed/9d5zrM4tTwU" title="Guild Ledger trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/yFcrCpdYXtc" title="Guild Ledger trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -78,19 +78,19 @@ image: /assets/guild-ledger/feature-1024x500.png
     </div>
     <div class="shots shots--portrait">
       <figure>
-        <img src="{{ '/assets/guild-ledger/fight.jpg' | relative_url }}" alt="A fight on a turn-based board: a wizard with Fireball, Frost and Lightning spells, reaching a captive held by raiders." width="540" height="960" loading="lazy">
+        <img src="{{ '/assets/guild-ledger/fight.jpg' | relative_url }}" alt="A boss fight on a turn-based board: four heroes facing a white wyrm, with marked strike squares, a turn-order strip, and Fireball, Frost and Lightning spells." width="540" height="960" loading="lazy">
         <figcaption>Lead the fight yourself on a small turn-based board, or roll the dice and trust the party you sent.</figcaption>
       </figure>
       <figure>
-        <img src="{{ '/assets/guild-ledger/party.jpg' | relative_url }}" alt="Picking a party for a contract: hero suitability numbers and a readiness bar showing 'Very likely · 95%' before sending." width="540" height="960" loading="lazy">
+        <img src="{{ '/assets/guild-ledger/party.jpg' | relative_url }}" alt="Picking a party for a contract: place banner for Ashenford Tower, hero suitability numbers, and a readiness bar showing 'Uncertain · 45%' beside 'Roll the dice' and 'Lead the attack yourself'." width="540" height="960" loading="lazy">
         <figcaption>Pick the party and read the odds before you send them.</figcaption>
       </figure>
       <figure>
-        <img src="{{ '/assets/guild-ledger/home.jpg' | relative_url }}" alt="The guild home screen: gold, weekly upkeep, who's ready, contracts on the board and who's away." width="540" height="960" loading="lazy">
+        <img src="{{ '/assets/guild-ledger/home.jpg' | relative_url }}" alt="The guild home screen: gold, weekly upkeep, rank, an illustration of the guild hall, contracts needing attention, and hero portraits." width="540" height="960" loading="lazy">
         <figcaption>Your guild at a glance: gold, who's ready, who's away and what's on the board this week.</figcaption>
       </figure>
       <figure>
-        <img src="{{ '/assets/guild-ledger/standings.jpg' | relative_url }}" alt="The standings: the guild's rank and renown against the other guilds in the realm." width="540" height="960" loading="lazy">
+        <img src="{{ '/assets/guild-ledger/standings.jpg' | relative_url }}" alt="The standings: your guild's rank and renown pinned above the realm's rival guilds and their crests." width="540" height="960" loading="lazy">
         <figcaption>Climb the standings past the rival guilds to first place.</figcaption>
       </figure>
     </div>
@@ -178,7 +178,7 @@ image: /assets/guild-ledger/feature-1024x500.png
   },
   "sameAs": [
     "https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger",
-    "https://www.youtube.com/watch?v=9d5zrM4tTwU"
+    "https://www.youtube.com/watch?v=yFcrCpdYXtc"
   ],
   "inLanguage": ["en", "pt", "es", "fr", "de", "it", "tr", "id"]
 }
