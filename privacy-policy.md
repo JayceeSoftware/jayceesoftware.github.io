@@ -6,49 +6,60 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 24 December 2026_
+_Last updated: 26 December 2026_
 
-Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. The first part states the defaults every title follows; the second part says, title by title, exactly what each one does with information about you, including any network access, telemetry or permissions. If a game or app is not listed below, it is not ours.
+Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. It starts with the defaults every title follows. Then it says, title by title, what each one does with information about you, including any network access, telemetry or permissions. After that come the parts several titles share: Google's ads, the app stores and emails you send us. If a game or app is not listed below, it is not ours.
+
+Questions about privacy go to **jayceesoftware.studio@gmail.com**. Our legal name and address are on our Google Play listings.
 
 ## The defaults every title follows
 
 - **No accounts.** Our games and apps do not ask you to sign up or sign in, and do not ask for your name, email address or any other personal information.
-- **Your saves stay on your device.** Anything a game or app saves (progress, settings) is stored locally on your device or in your browser's local storage. We do not upload, synchronise or back up your saves, and uninstalling the app or clearing browser storage deletes them. The one exception is a feedback report you choose to send, where a title's section below says the report includes your save.
+- **Your saves stay on your device.** Anything a game or app saves (progress, settings) is stored locally on your device or in your browser's local storage. We do not upload, synchronise or back up your saves, and uninstalling the app or clearing browser storage deletes them. Some phones can copy apps and their data when you move to a new phone. That is a feature of the phone, and we don't receive a copy. The one exception is a feedback report you choose to send, where a title's section below says the report includes your save.
 - **No permissions we don't need.** By default, our games and apps do not request contacts, location, camera, microphone or file access. If a specific title needs network access, telemetry or a device permission, its section below says exactly why.
-- **No selling of data.** We do not sell or rent information about you, and we do not collect anything beyond what each title's section states.
+- **No selling of data for money.** We do not sell or rent information about you for money, and we do not collect anything beyond what this page states. Some US state laws also use the words "sale" or "sharing" for passing data to an advertising company. [Ads from Google AdMob](#ads-from-google-admob) explains how to opt out of that.
 - **Third parties, named.** Where a title includes third-party software or services that handle data (for example an advertising network), its section names the party, lists what it may collect and links to that party's own policy.
 
 ## Games and apps covered
 
-### Guild Ledger (free edition, with ads — Android)
+### Guild Ledger (free edition with ads, Android)
 
-Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound) stay on your device as described above.
+Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound) stay on your device as described above. The game plays offline. It uses the internet for ads and, if you say yes, for analytics.
 
-The free edition shows a full-screen advertisement now and then between game weeks. Ads are served by **Google AdMob**, a service of Google LLC. To serve and measure ads, the AdMob SDK may collect:
+**Ads.** The free edition shows a full-screen ad now and then between game weeks. The ads come from Google AdMob. Its software starts when you open the game, so it can send data to Google before you see your first ad. [Ads from Google AdMob](#ads-from-google-admob) lists what it collects and the choices you have. To change an ad choice, open **Settings → Ads → Ad privacy options**. The button appears where Google's consent tool says you have choices to review.
 
-- your device's **advertising ID** (which you can reset or delete in your Android settings);
-- **device information** such as model, operating system version, language and screen size;
-- your **approximate location**, inferred from your IP address;
-- **ad interaction data**: which ads were shown, viewed or tapped;
-- **diagnostic information** about the ads SDK itself, such as whether an ad loaded or failed.
+**Optional analytics (only if you say yes).** The free edition can send usage statistics to **Google Analytics for Firebase**, a service of Google LLC, so we can see how many players return and where they stop playing. It is off until you say yes. Newer versions ask you once, after a week in the game that went well. In any version that has it, you can change your mind with the **Analytics** switch under **Settings → Ads**. The game plays the same either way, and this is a separate choice from the ad consent. When it is on, Firebase may collect:
 
-This information is sent to Google and used for advertising, including — where you have consented — personalised advertising, for analytics and measurement, and for fraud prevention and security. Google's own policy describes it in full: [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads). The free edition therefore needs network access. Apart from the optional analytics described below, the game itself makes no other connection.
-
-**Consent.** If you are in the European Economic Area, the United Kingdom, Switzerland or a US state with an applicable privacy law, the game asks for your choices the first time it runs, using Google's consent framework, and shows only non-personalised ads unless you consent to more. You can review or change those choices at any time under **Settings → Ads → Ad privacy options** in the game.
-
-**Optional analytics (only if you say yes).** The free edition can send usage statistics to **Google Analytics for Firebase**, a service of Google LLC, so we can see how many players return and where they stop playing. It is off until you say yes. Newer versions ask you once, after a week in the game that went well; in any version that has it, you can change your mind with the **Analytics** switch under **Settings**. The game plays the same either way, and this is a separate choice from the ad consent above. Switching it off stops collection straight away and clears the ID and any statistics still waiting on your device. When it is on, Firebase may collect:
-
-- a random **app instance ID** created for this installation (not your advertising ID, which the game tells Firebase not to collect, and not linked to any account);
-- **sessions**: when the game is opened and for how long;
+- a random **app instance ID** created for this installation (the game tells Firebase not to collect your advertising ID, and there is no account to link it to);
+- **use of the app**: the first time it is opened with analytics on, later sessions and how long they last, updates to the game or to Android, and whether the game's data is cleared or the game is removed;
+- **ad activity in the game**, such as an ad being requested, shown or tapped;
 - **device information** such as model, operating system version and language;
-- your **approximate location** (country or region), derived from a masked IP address;
+- your **approximate location** (country, region and city), estimated from your IP address;
 - three game **milestones**, each sent once with no other detail: your first hire, your first completed quest, and reaching week 8.
 
-We never send your name, your saved game, a user ID or anything you type. We use these statistics only to understand and improve the game, never for advertising. Analytics data is not used to personalise ads or shared with advertisers. Google processes it for us under the Google Analytics terms, encrypts it in transit and keeps it for at most 14 months. Google's description of how it uses data: [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+We never send your name, your saved game, a user ID or anything you type. We use these statistics only to understand and improve the game. The game tells Firebase not to use them for advertising or to personalise ads.
 
-### Guild Ledger Premium (paid edition — Android)
+Switching analytics off stops collection straight away. It also clears the ID and any statistics still waiting on your device. Google deletes statistics linked to the ID after 14 months at most. Totals that don't single anyone out can stay in our reports for longer. Google says it does not log or store the IP addresses Analytics receives from users in the EU, Switzerland or the UK. Here is [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
-The same game without advertising or analytics. It contains no advertising or analytics SDK, requests no network permission, and collects, stores or shares **no** personal information at all. Your purchase is handled by Google Play under Google's terms and privacy policy; we receive no personal details from it.
+**Rating the game.** After a good week the game may ask Google Play to show its rating window, once. Play decides whether to show it. If you leave a rating or review, it goes to Google Play and appears there like any other review.
+
+**Permissions.** The game asks Android for internet access, network status and vibration. Google's ads and analytics software adds access to the advertising ID, Android's ad measurement, basic phone status (such as the type of mobile network), the Google Play install source and short background tasks. None of these give access to your contacts, files, camera, microphone or precise location.
+
+### Guild Ledger Premium (paid edition, Android)
+
+The same game without advertising or analytics. It contains no advertising or analytics SDK and requests no network permission. The game sends us nothing. It can ask Google Play to show its rating window once, as in the free edition. Google Play handles your purchase, and [App stores and purchases](#app-stores-and-purchases) says what we see of it.
+
+### Podium Chasers (Android)
+
+Podium Chasers is a single-player racing-team management game. Your careers and settings (such as sound, vibration and text size) stay on your device as described above. The game plays offline and uses the internet only for ads and for the Premium purchase.
+
+**Ads.** The free game shows a full-screen ad now and then between race weekends. A new player's first three race weekends have no ads. The ads come from Google AdMob. Its software can start when you open the game, so it can send data to Google before you see your first ad. [Ads from Google AdMob](#ads-from-google-admob) lists what it collects and the choices you have. To change an ad choice, open **Settings → Ad privacy options**. The button appears where Google's consent tool says you have choices to review.
+
+**Premium.** Premium is a one-time purchase inside the game that removes the ads for good. Google Play handles the payment and tells the game whether you own Premium. [App stores and purchases](#app-stores-and-purchases) says what we see of it.
+
+**No analytics or feedback tools.** The game has no analytics of its own and doesn't record your voice or screen. It does not ask for your microphone, camera, contacts, files or location.
+
+**Permissions.** The game asks Android for internet access, network status and vibration. Google's ads software adds access to the advertising ID, Android's ad measurement, basic phone status (such as the type of mobile network) and short background tasks. Google Play's payment software adds permission to make purchases.
 
 ### Hero After Hero (browser and Windows)
 
@@ -87,18 +98,64 @@ myTrails is a hiking trail finder for Portugal and Spain. It is a static web app
 
 The app contains no advertising or third-party analytics SDKs, and we do not sell or rent any information about you.
 
+## Ads from Google AdMob
+
+This part covers our Android games that show ads. The ads come from **Google AdMob**, a service of Google LLC. Google's software inside the game collects this information and shares it with Google:
+
+- your **IP address**, which can be used to estimate your approximate location;
+- your device's **advertising ID**, the **app set ID** (an ID that covers our apps on your device) and, where it applies, other identifiers linked to accounts signed in on the device;
+- **how you use the app and its ads**, such as opening the app, taps and video views;
+- **diagnostic information**, such as crash logs, launch time, freezes and energy use;
+- **device information**, such as model, operating system version and language.
+
+Google uses it to choose and show ads, measure them, prevent fraud and fix problems. Where your choices allow it, Google also uses it to personalise ads. Google encrypts it on the way to its servers. We don't add your name, your saved game or anything you type. In our AdMob reports we see totals, such as how many ads were shown and what they earned.
+
+Other advertising companies that work with Google may also receive data when an ad is chosen, shown or measured. Google publishes its [list of advertising partners](https://support.google.com/admob/answer/9012903), with a link to each company's own policy.
+
+**Europe.** In the European Economic Area, the United Kingdom and Switzerland, the game shows Google's consent form before it requests any ads. The form lists the companies involved and what each wants to use data for. If you refuse, you may still see ads that are not personalised. With the least consent these are what Google calls limited ads, which still use data such as your IP address to deliver the ad. You can change or withdraw your choice at any time with **Ad privacy options** in the game's settings.
+
+**United States.** If your state has a privacy law that Google's tool covers, **Ad privacy options** in the game's settings lets you opt out of the "sale or sharing" of your personal information. The game does not ask when it starts, so open that option if you want to opt out.
+
+**Everywhere.** You can reset or delete the advertising ID in your Android settings. You can also turn off personalised ads for your Google Account in [My Ad Center](https://myadcenter.google.com/). Deleting the game removes the ad choices stored on your device. It does not delete what Google already has.
+
+**How long Google keeps it.** Google says it removes part of the IP address from its ad logs after 9 months, and cookie information after 18 months.
+
+Google explains this in its own words:
+
+- [How Google uses data from its partners' sites and apps](https://business.safety.google/privacy/)
+- [Advertising at Google](https://policies.google.com/technologies/ads)
+- [Google's privacy policy](https://policies.google.com/privacy)
+
+## App stores and purchases
+
+Google Play and itch.io have their own privacy policies for what they collect when you download, buy or review something. They then show us some of it.
+
+- **Google Play** shows us statistics such as installs, countries and device models. It also shows us crash and freeze reports from Android, and any rating or review you post, with the name you post it under.
+- **If you buy something on Google Play**, Google handles the payment. We never see your card or bank details. Google's sales reports show us the order number, date, price, device model and country, and in some countries the city, state or postcode.
+
+## When you email us
+
+If you email us, we receive your address and whatever you write, and we use them to answer you. Our mailbox is Gmail, so Google stores the messages for us. Ask us to delete your messages and we will.
+
+## Where data is handled
+
+We are a small team and use other companies' services: Google for ads, analytics, Google Play and email, and Cloudflare for the feedback and play data described above. Google says it has servers around the world, so your information may be handled outside the country where you live.
+
 ## Children
 
-Our games and apps are not directed at children under 13, and we do not knowingly collect information from them. If you are a parent and believe a child has used one of our titles, uninstalling it (or clearing browser storage for a web build) removes everything stored on the device; where an app shows ads, the advertising ID can be reset in Android's settings.
+Our games and apps are not directed at children under 13, and we do not knowingly collect information from them. If you are a parent and believe a child has used one of our titles, uninstalling it (or clearing browser storage for a web build) removes everything stored on the device. Where an app shows ads, the advertising ID can be reset or deleted in Android's settings. If you think a child has sent us a message or a report, email us and we will delete it.
 
 ## Your rights
 
-Our games and apps never ask who you are, and the play data described above is tied only to a random ID that we cannot link to you. That means we cannot find one person's play data to show, correct or delete it. You stay in control in these ways:
+Depending on where you live, the law may give you the right to see, correct, delete or get a copy of information about you, to object to its use or limit it, and to withdraw a consent you gave. Withdrawing consent doesn't affect what was done before. To use a right, email us at **jayceesoftware.studio@gmail.com**. If you are in the European Economic Area, the United Kingdom or Switzerland, you can also complain to your data protection authority.
 
-- **Guild Ledger analytics:** switch **Analytics** off in Settings. Collection stops, and the ID on your device is discarded.
+Our games and apps never ask who you are, and the play data described above is tied only to a random ID that we cannot link to you. That means we usually cannot find one person's play data to show, correct or delete it. You stay in control in these ways:
+
+- **Guild Ledger analytics:** switch **Analytics** off under **Settings → Ads**. Collection stops, and the ID on your device is discarded. Statistics already sent are deleted after 14 months at most.
 - **Hero After Hero play data:** turn **Share playtest data** off in Settings. Sharing stops, and the random ID and unsent events are deleted from your device. Events already sent are deleted within 90 days.
 - **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
-- **Ads:** what an ad-supported app shares with its advertising provider is governed by that provider's policy and controls, linked in the title's section above.
+- **Ads:** use **Ad privacy options** in the game's settings where it appears, and the Google controls in [Ads from Google AdMob](#ads-from-google-admob). Google holds this data, so requests about it go to Google.
+- **An email you sent:** ask us and we will delete it.
 
 If you have a question about this policy, or believe something here is wrong, contact us at **jayceesoftware.studio@gmail.com**.
 
