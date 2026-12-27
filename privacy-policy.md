@@ -53,7 +53,11 @@ The same game without advertising or analytics. It contains no advertising or an
 
 Podium Chasers is a single-player racing-team management game. Your careers and settings (such as sound, vibration and text size) stay on your device as described above. The game plays offline and uses the internet only for ads.
 
-**Ads.** The free game shows a full-screen ad now and then between race weekends. A new player's first three race weekends have no ads. The ads come from Google AdMob. Its software can start when you open the game, so it can send data to Google before you see your first ad. [Ads from Google AdMob](#ads-from-google-admob) lists what it collects and the choices you have. To change an ad choice, open **Settings → Ad privacy options**. The button appears where Google's consent tool says you have choices to review.
+**Age group in the Google Play release.** When you first open the game, you can choose **Under 18**, **18 or over** or **Skip**. The game saves your choice on your device. It doesn't ask for your birth date or send your answer to us or Google. You can change it in **Settings → Age group**.
+
+If you choose **Under 18** or skip the question, you can play the full game. The game only asks Google for consent information or ads if you choose **18 or over**. If you change that answer later, the game stops requesting ads. Close the game completely to stop any Google ads software already running. Changing your answer doesn't delete information Google already received.
+
+**Ads for adults.** The game shows a full-screen ad now and then between race weekends. A new player's first three race weekends have no ads. The ads come from Google AdMob. Its software can start when you open the game, so it can send data to Google before you see your first ad. [Ads from Google AdMob](#ads-from-google-admob) lists what it collects and the choices you have. To change an ad choice, open **Settings → Ad privacy options**. The button appears where Google's consent tool says you have choices to review.
 
 **Google Play release.** The game has no analytics of its own and doesn't record your voice or screen. It does not ask for your microphone, camera, contacts, files or location.
 
