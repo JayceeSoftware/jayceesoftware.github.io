@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 26 December 2026_
+_Last updated: 27 December 2026_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. It starts with the defaults every title follows. Then it says, title by title, what each one does with information about you, including any network access, telemetry or permissions. After that come the parts several titles share: Google's ads, the app stores and emails you send us. If a game or app is not listed below, it is not ours.
 
@@ -51,15 +51,13 @@ The same game without advertising or analytics. It contains no advertising or an
 
 ### Podium Chasers (Android)
 
-Podium Chasers is a single-player racing-team management game. Your careers and settings (such as sound, vibration and text size) stay on your device as described above. The game plays offline and uses the internet only for ads and for the Premium purchase.
+Podium Chasers is a single-player racing-team management game. Your careers and settings (such as sound, vibration and text size) stay on your device as described above. The game plays offline and uses the internet only for ads.
 
 **Ads.** The free game shows a full-screen ad now and then between race weekends. A new player's first three race weekends have no ads. The ads come from Google AdMob. Its software can start when you open the game, so it can send data to Google before you see your first ad. [Ads from Google AdMob](#ads-from-google-admob) lists what it collects and the choices you have. To change an ad choice, open **Settings → Ad privacy options**. The button appears where Google's consent tool says you have choices to review.
 
-**Premium.** Premium is a one-time purchase inside the game that removes the ads for good. Google Play handles the payment and tells the game whether you own Premium. [App stores and purchases](#app-stores-and-purchases) says what we see of it.
+**Google Play release.** The game has no analytics of its own and doesn't record your voice or screen. It does not ask for your microphone, camera, contacts, files or location.
 
-**No analytics or feedback tools.** The game has no analytics of its own and doesn't record your voice or screen. It does not ask for your microphone, camera, contacts, files or location.
-
-**Permissions.** The game asks Android for internet access, network status and vibration. Google's ads software adds access to the advertising ID, Android's ad measurement, basic phone status (such as the type of mobile network) and short background tasks. Google Play's payment software adds permission to make purchases.
+**Permissions.** The game asks Android for internet access, network status and vibration. Google's ads software adds access to the advertising ID, basic phone status (such as the type of mobile network) and short background tasks.
 
 ### Hero After Hero (browser and Windows)
 
