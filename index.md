@@ -83,11 +83,12 @@ image: /assets/brand/og-card-1200x630.png
       <h2 id="dev-title">What we're making next</h2>
     </div>
     <div class="dev-note__body">
-      <p>More single-player management games, and a few small tools. We will add each one here with its own page once it is ready to play. Until then, no dates.</p>
+      <p>More single-player games, and a few small tools. We will add each one here with its own page once it is ready to play. Until then, no dates.</p>
       <ul class="dev-list">
         <li><div><strong>Football club management</strong> <span>fictional clubs, leagues and players</span></div></li>
         <li><div><strong>Open-wheel motorsport</strong> <span>managing a racing team</span></div></li>
         <li><div><strong>Comedy pro-wrestling</strong> <span>an idle game</span></div></li>
+        <li><div><strong>Raindrop physics game</strong> <span>bending springy leaves from the canopy to the stream</span></div></li>
         <li><div><strong>Small utility apps</strong> <span>offline-first, no accounts</span></div></li>
       </ul>
     </div>
