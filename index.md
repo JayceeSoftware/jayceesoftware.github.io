@@ -135,6 +135,7 @@ image: /assets/brand/og-card-1200x630.png
     </div>
     <ul class="channels">
       <li><a class="channel channel--mail" href="mailto:jayceesoftware.studio@gmail.com"><span class="channel__name">Email</span><span class="channel__handle">jayceesoftware.studio@gmail.com</span></a></li>
+      <li><a class="channel" href="https://discord.gg/HjR2pK9PaK" rel="noopener"><span class="channel__name">Discord</span><span class="channel__handle">Jay Cee Software</span></a></li>
       <li><a class="channel" href="https://www.youtube.com/@jayceesoftware" rel="noopener"><span class="channel__name">YouTube</span><span class="channel__handle">@jayceesoftware</span></a></li>
       <li><a class="channel" href="https://jaycee-software.itch.io" rel="noopener"><span class="channel__name">itch.io</span><span class="channel__handle">jaycee-software</span></a></li>
       <li><a class="channel" href="https://github.com/JayceeSoftware" rel="noopener"><span class="channel__name">GitHub</span><span class="channel__handle">JayceeSoftware</span></a></li>
@@ -155,6 +156,7 @@ image: /assets/brand/og-card-1200x630.png
   "email": "jayceesoftware.studio@gmail.com",
   "description": "Indie games and apps from a small team.",
   "sameAs": [
+    "https://discord.gg/HjR2pK9PaK",
     "https://www.youtube.com/@jayceesoftware",
     "https://jaycee-software.itch.io",
     "https://github.com/JayceeSoftware",

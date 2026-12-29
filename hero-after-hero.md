@@ -132,7 +132,7 @@ image: /assets/hero-after-hero/overworld.jpg
 <section class="section section--elevated section--tight" aria-labelledby="about-title">
   <div class="container">
     <h2 id="about-title" class="eyebrow">About us</h2>
-    <p class="about-note">We are Jay Cee Software, a small indie team making games and apps. Questions or feedback: <a href="mailto:jayceesoftware.studio@gmail.com">jayceesoftware.studio@gmail.com</a>. Our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> and <a href="{{ '/terms' | relative_url }}">terms of service</a> cover every game and app we publish.</p>
+    <p class="about-note">We are Jay Cee Software, a small indie team making games and apps. Chat with us or share feedback on <a href="https://discord.gg/HjR2pK9PaK" rel="noopener">Discord</a>, or write to <a href="mailto:jayceesoftware.studio@gmail.com">jayceesoftware.studio@gmail.com</a>. Our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> and <a href="{{ '/terms' | relative_url }}">terms of service</a> cover every game and app we publish.</p>
   </div>
 </section>
 
