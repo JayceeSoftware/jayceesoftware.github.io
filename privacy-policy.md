@@ -78,17 +78,17 @@ The game never sends your age answer, your name, your saved careers, your voice,
 
 Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Your worlds and settings are saved locally on your computer or in your browser's local storage.
 
-**Anonymous telemetry (only if you say yes).** The first time you enter a world, the game asks whether you want to share play data. Nothing is collected or sent unless you say yes, and the game plays the same either way. If you say yes, it goes to our own feedback server (hosted on Cloudflare Workers) so we can see launches, error counts and where players get stuck. In **Settings**, turn off **Share playtest data** at any time to stop sharing and delete unsent events and the random ID on your device.
+**Anonymous play counts** are on by default in release and playtest builds that show this switch in **Settings**. The game can send a launch count before you reach Settings. Our server on Cloudflare Workers adds up counts each day by build, platform and release or playtest channel. They cover launches, time played, screens visited, errors and actions such as taking work or finishing a fight. We also count how often players see, accept or decline the playtest question. These counts carry no install or session ID. Turn off **Anonymous play counts** to stop sending counts and discard unsent counts.
 
-Builds released before 24 December 2026 shared this data by default. If you played one, the game deletes that build's random ID and unsent events from your device, then asks you too. If you had already turned sharing off, it stays off.
-
-If you say yes, the game sends:
+**Return visits and milestones** are optional in playtests. Release builds with the new controls never send these events. Saying no in a playtest leaves anonymous counts on. If you say yes, the game sends the following information to the same server.
 
 - random **install and session IDs** to count return visits (not linked to any account or personal identity);
 - **build and platform** (such as browser or Windows), event times, play time and error count;
 - **first milestones**: starting a world and hero, taking work, getting paid (a range), buying food, arriving, taking a contract, starting a fight, winning or losing, dying (a broad cause) and choosing a successor.
 
-These events contain no names, saved games, messages, images, audio or error text. We delete them from our server within 90 days.
+Turning off **Return visits and milestones** deletes the local ID and unsent events. Turning off play counts in a playtest also turns off return tracking. We keep anonymous daily totals as statistics. We delete batch IDs used to prevent duplicate counts after seven days. We delete raw events after analysis or within 90 days, whichever comes first. Neither counts nor events include names, saved games, messages, images, audio or error text.
+
+**Older builds** with a single **Share playtest data** switch ask before sharing events. Builds released before 24 December 2026 shared events by default. When you upgrade to a playtest that asks first, it deletes the old ID and unsent events before asking. If you had switched off event sharing, it stays off.
 
 **Feedback reports (only when you send one).** Some builds have a feedback button and shortcut keys (F7, F8 and F9). Nothing is sent until you use them. A report goes to the same server and includes:
 
@@ -166,7 +166,7 @@ Our games and apps never ask who you are, and the play data described above is t
 
 - **Guild Ledger (free)**. Open **Settings → Privacy**. Turn off **Share how I play** to stop linking visits or **Play statistics** to stop both kinds of statistics. In older versions, turn off **Analytics** under **Settings → Ads** to stop Firebase and clear its ID. Google deletes linked statistics within 14 months.
 - **Podium Chasers play data:** turn **Anonymous usage totals** or **Share detailed play data** off in **Settings → Privacy** (or change your age group). Turning detailed play data off stops sharing and deletes the random ID and unsent events on your device; events already sent are deleted within 30 days.
-- **Hero After Hero play data:** turn **Share playtest data** off in Settings. Sharing stops, and the random ID and unsent events are deleted from your device. Events already sent are deleted within 90 days.
+- **Hero After Hero play data:** turn off **Anonymous play counts** in Settings to stop sharing. In playtests this also deletes the local ID and unsent events. To stop only the events, turn off **Return visits and milestones**. Older builds use **Share playtest data**. We delete events already sent within 90 days.
 - **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
 - **Ads:** use **Ad privacy options** in the game's settings where it appears, and the Google controls in [Ads from Google AdMob](#ads-from-google-admob). Google holds this data, so requests about it go to Google.
 - **An email you sent:** ask us and we will delete it.
