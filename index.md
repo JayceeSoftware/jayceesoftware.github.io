@@ -87,7 +87,7 @@ image: /assets/brand/og-card-1200x630.png
       <ul class="dev-list">
         <li><div><strong>Football club management</strong> <span>fictional clubs, leagues and players</span></div></li>
         <li><div><strong>Open-wheel motorsport</strong> <span>managing a racing team</span></div></li>
-        <li><div><strong>Comedy pro-wrestling</strong> <span>an idle game</span></div></li>
+        <li><div><strong>1970s/80s wrestling territory</strong> <span>a roguelike card RPG</span></div></li>
         <li><div><strong>Raindrop physics game</strong> <span>bending springy leaves from the canopy to the stream</span></div></li>
         <li><div><strong>Small utility apps</strong> <span>offline-first, no accounts</span></div></li>
       </ul>
