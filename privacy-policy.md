@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 27 December 2026_
+_Last updated: 30 December 2026_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. It starts with the defaults every title follows. Then it says, title by title, what each one does with information about you, including any network access, telemetry or permissions. After that come the parts several titles share: Google's ads, the app stores and emails you send us. If a game or app is not listed below, it is not ours.
 
@@ -24,11 +24,18 @@ Questions about privacy go to **jayceesoftware.studio@gmail.com**. Our legal nam
 
 ### Guild Ledger (free edition with ads, Android)
 
-Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound) stay on your device as described above. The game plays offline. It uses the internet for ads and, if you say yes, for analytics.
+Guild Ledger is a single-player guild-management game. Saved games and settings (difficulty, text size, sound) stay on your device as described above. The game plays offline. It uses the internet for ads and play statistics. The controls depend on which version you have.
 
 **Ads.** The free edition shows a full-screen ad now and then between game weeks. The ads come from Google AdMob. Its software starts when you open the game, so it can send data to Google before you see your first ad. [Ads from Google AdMob](#ads-from-google-admob) lists what it collects and the choices you have. To change an ad choice, open **Settings → Ads → Ad privacy options**. The button appears where Google's consent tool says you have choices to review.
 
-**Optional analytics (only if you say yes).** The free edition can send usage statistics to **Google Analytics for Firebase**, a service of Google LLC, so we can see how many players return and where they stop playing. It is off until you say yes. Newer versions ask you once, after a week in the game that went well. In any version that has it, you can change your mind with the **Analytics** switch under **Settings → Ads**. The game plays the same either way, and this is a separate choice from the ad consent. When it is on, Firebase may collect:
+**Versions with Settings → Privacy.** We use play statistics to see where players get stuck and improve the game. Your choices are separate from ad consent. We never use these statistics for ads or include your name, saved game or anything you type.
+
+- **Play statistics** starts on, even if you declined Firebase analytics in an earlier version. We count opens, play time, screen visits, game actions and results, errors and answers to the sharing question. Our server adds these counts to daily totals by game version and platform. They carry no installation or session ID. We cannot pick out or delete one person's contribution to the totals. Turn this switch off to stop both kinds of statistics.
+- **Share how I play** starts off. Only if you agree, the game stores a random number on your device. It links your visits and records the order and timing of screens, actions and results from then on. This helps us see whether you come back and what happened before you left. Turning sharing off deletes the number and unsent events from your device. We delete individual events from our server within 90 days. You can leave totals on.
+
+[Cloudflare](https://www.cloudflare.com/privacypolicy/) hosts our server and processes your IP address to deliver requests. We do not include it in our play statistics.
+
+**Versions with Settings → Ads → Analytics.** These use Google Analytics for Firebase only if you agree. When it is on, Firebase may collect:
 
 - a random **app instance ID** created for this installation (the game tells Firebase not to collect your advertising ID, and there is no account to link it to);
 - **use of the app**: the first time it is opened with analytics on, later sessions and how long they last, updates to the game or to Android, and whether the game's data is cleared or the game is removed;
@@ -43,7 +50,7 @@ Switching analytics off stops collection straight away. It also clears the ID an
 
 **Rating the game.** After a good week the game may ask Google Play to show its rating window, once. Play decides whether to show it. If you leave a rating or review, it goes to Google Play and appears there like any other review.
 
-**Permissions.** The game asks Android for internet access, network status and vibration. Google's ads and analytics software adds access to the advertising ID, Android's ad measurement, basic phone status (such as the type of mobile network), the Google Play install source and short background tasks. None of these give access to your contacts, files, camera, microphone or precise location.
+**Permissions.** The game asks Android for internet access, network status and vibration. Depending on the version, Google's ads or analytics software adds access to the advertising ID, Android's ad measurement, basic phone status (such as the type of mobile network), the Google Play install source and short background tasks. None of these give access to your contacts, files, camera, microphone or precise location.
 
 ### Guild Ledger Premium (paid edition, Android)
 
@@ -153,7 +160,7 @@ Depending on where you live, the law may give you the right to see, correct, del
 
 Our games and apps never ask who you are, and the play data described above is tied only to a random ID that we cannot link to you. That means we usually cannot find one person's play data to show, correct or delete it. You stay in control in these ways:
 
-- **Guild Ledger analytics:** switch **Analytics** off under **Settings → Ads**. Collection stops, and the ID on your device is discarded. Statistics already sent are deleted after 14 months at most.
+- **Guild Ledger (free)**. Open **Settings → Privacy**. Turn off **Share how I play** to stop linking visits or **Play statistics** to stop both kinds of statistics. In older versions, turn off **Analytics** under **Settings → Ads** to stop Firebase and clear its ID. Google deletes linked statistics within 14 months.
 - **Hero After Hero play data:** turn **Share playtest data** off in Settings. Sharing stops, and the random ID and unsent events are deleted from your device. Events already sent are deleted within 90 days.
 - **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
 - **Ads:** use **Ad privacy options** in the game's settings where it appears, and the Google controls in [Ads from Google AdMob](#ads-from-google-admob). Google holds this data, so requests about it go to Google.
