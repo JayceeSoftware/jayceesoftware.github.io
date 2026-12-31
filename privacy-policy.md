@@ -100,6 +100,24 @@ Pressing F9 or double-tapping the button sends a report straight away. F7 starts
 
 Hero After Hero contains no ads or advertising SDKs.
 
+### Cheap Heat (Windows, public alpha)
+
+Cheap Heat is a wrestling card game about a career on the road. Your career, the record of your past careers and your settings are saved on your computer, in `%APPDATA%\Godot\app_userdata\Cheap Heat\`.
+
+**Play totals are off until you say yes.** The first time you start the game, it asks whether it may send play totals, with **Share** and **Don't share**. Nothing is sent before you answer, and nothing at all if you choose **Don't share** or close the question. If you choose **Share**, the game sends counts to our server on Cloudflare Workers, which adds them up each day by build and platform. They cover:
+
+- launches, time played and which screens you visit;
+- game actions such as starting a career, playing a card or choosing a stop on the map, and whether the game accepted them;
+- how far careers get (first match, first win, the second Tier, how a career ended), split by class and by whether it is your first, second or a later career;
+- whether you take or skip the tips;
+- errors, counted by broad kind and by the part of the game they came from, never the error text or a file path.
+
+These counts carry no install or session ID. Nothing you type, no names, no saves and no screenshots are sent. The game never uses your microphone. Error counts that could not be sent yet may wait in a small file next to your saves for up to six days, then they are sent or deleted. We cannot pick out or delete one person's part in the daily totals. We keep those totals as statistics. We delete the batch IDs used to avoid counting something twice after seven days.
+
+Turn off **Share play totals** in **Settings** at any time. Counts not yet sent, and that file, are deleted at once, and the game sends nothing more, also after you restart it.
+
+The public alpha has no feedback button. Settings and the end of a career have a **Tell us** button that opens the game's itch.io page in your browser, where you can leave a comment. itch.io handles that under its own privacy policy. Cheap Heat contains no ads or advertising SDKs.
+
 ### myTrails (web app / PWA, private playtest)
 
 myTrails is a hiking trail finder for Portugal and Spain. It is a static web app (a PWA) hosted on the Jay Cee Software studio Cloudflare account. There are **no accounts** and no sign-in: the app URL is shared directly with the testers taking part. Your saved settings and the app's offline cache stay on your device.
