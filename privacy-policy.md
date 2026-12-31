@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 30 December 2026_
+_Last updated: 31 December 2026_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. It starts with the defaults every title follows. Then it says, title by title, what each one does with information about you, including any network access, telemetry or permissions. After that come the parts several titles share: Google's ads, the app stores and emails you send us. If a game or app is not listed below, it is not ours.
 
@@ -30,7 +30,7 @@ Guild Ledger is a single-player guild-management game. Saved games and settings 
 
 **Versions with Settings → Privacy.** We use play statistics to see where players get stuck and improve the game. Your choices are separate from ad consent. We never use these statistics for ads or include your name, saved game or anything you type.
 
-- **Play statistics** starts on, even if you declined Firebase analytics in an earlier version. We count opens, play time, screen visits, game actions and results, errors and answers to the sharing question. Our server adds these counts to daily totals by game version and platform. They carry no installation or session ID. We cannot pick out or delete one person's contribution to the totals. Turn this switch off to stop both kinds of statistics.
+- **Play statistics** starts on, even if you declined Firebase analytics in an earlier version. We count opens, play time, screen visits, game actions and results, errors (split by broad kind and by the part of the game they came from, never the error text or a file path) and answers to the sharing question. Our server adds these counts to daily totals by game version and platform. They carry no installation or session ID. We cannot pick out or delete one person's contribution to the totals. Turn this switch off to stop both kinds of statistics.
 - **Share how I play** starts off. Only if you agree, the game stores a random number on your device. It links your visits and records the order and timing of screens, actions and results from then on. This helps us see whether you come back and what happened before you left. Turning sharing off deletes the number and unsent events from your device. We delete individual events from our server within 90 days. You can leave totals on.
 
 [Cloudflare](https://www.cloudflare.com/privacypolicy/) hosts our server and processes your IP address to deliver requests. We do not include it in our play statistics.
