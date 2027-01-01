@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 1 January 2027_
+_Last updated: 2 January 2027_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. It starts with the defaults every title follows. Then it says, title by title, what each one does with information about you, including any network access, telemetry or permissions. After that come the parts several titles share: Google's ads, the app stores and emails you send us. If a game or app is not listed below, it is not ours.
 
@@ -120,7 +120,7 @@ Pressing F9 or double-tapping the button sends a report straight away. F7 starts
 
 Hero After Hero contains no ads or advertising SDKs.
 
-### Cheap Heat (Windows, public alpha)
+### Cheap Heat (Windows and browser, public alpha)
 
 Cheap Heat is a wrestling card game about a career on the road. Your career, the record of your past careers and your settings are saved on your computer, in `%APPDATA%\Jay Cee Software\Cheap Heat\`. If you played an older build, the first launch copies your saves there from `%APPDATA%\Godot\app_userdata\Cheap Heat\` and leaves the old files in place.
 
@@ -208,6 +208,7 @@ Our games and apps never ask who you are, and the play data described above is t
 - **Podium Chasers play data:** turn **Anonymous usage totals** or **Share detailed play data** off in **Settings → Privacy** (or change your age group). Turning detailed play data off stops sharing and deletes the random ID and unsent events on your device; events already sent are deleted within 30 days.
 - **Director's Journey: Football play data:** turn **Anonymous play totals** or **Detailed play data** off in **Settings**. Turning detailed play data off deletes the random number and unsent events on your device. Events already sent are deleted within 30 days.
 - **Hero After Hero play data:** turn off **Anonymous play counts** in Settings to stop sharing. In playtests this also deletes the local ID and unsent events. To stop only the events, turn off **Return visits and milestones**. Older builds use **Share playtest data**. We delete events already sent within 90 days.
+- **Cheap Heat play data:** turn off **Share play totals** in **Settings** to stop sending counts. That deletes unsent counts and the waiting error-count file on your device. Daily totals carry no ID, so we cannot pick out one person's part in them.
 - **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
 - **Ads:** use **Ad privacy options** in the game's settings where it appears, and the Google controls in [Ads from Google AdMob](#ads-from-google-admob). Google holds this data, so requests about it go to Google.
 - **An email you sent:** ask us and we will delete it.
