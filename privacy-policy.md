@@ -76,7 +76,11 @@ The game never sends your age answer, your name, your saved careers, your voice,
 
 ### Director's Journey: Football (Android, closed test on Google Play)
 
-Director's Journey: Football is a single-player football club management game. Your careers, achievements and settings stay on your device as described above. The game plays offline. From version 0.1.2 it uses the internet for play statistics. Versions 0.1.0 and 0.1.1 have no internet access and send us nothing. The game contains no ads, and no advertising or analytics software from other companies.
+Director's Journey: Football is a single-player football club management game. It plays offline. Your careers, achievements and settings stay on your device. Closed test versions 0.1.0 and 0.1.1 send us nothing. Version 0.1.2 introduced play statistics and has no ads.
+
+**Ads edition, from version 0.1.3.** The free game has ads for adults. We ask which age group you're in. Your answer stays on this device. You can skip the question or change your answer in Settings under Privacy. If you skip or choose Under 18, you can play the whole game without ads or play statistics. Only 18 or over turns on the features described below. If you change your answer after ads have started, close and reopen the game to finish the change. Your play statistics settings are kept for when they apply again.
+
+**Ads.** After a match report, you may see a full-screen ad from Google AdMob. Its software starts when you open the game, once you have chosen 18 or over and answered any privacy message, so it can send data to Google before you see your first ad. See [Ads from Google AdMob](#ads-from-google-admob) for the information Google and its partners use, including your IP address, device identifiers, interactions and diagnostics. Where Google offers privacy choices you can return to them in Settings under Privacy, then Ad privacy options. Your ad choices and play statistics settings are separate. We never use your play statistics to choose ads.
 
 **Anonymous play totals (on by default).** The game tells you about these on its title screen. It counts opens, time played, screens visited, game actions and their results, how careers start, how far they get and how they end, match results and how you followed them, errors (by broad kind and by the part of the game they came from, never the error text or a file path), and answers to the question below. Our server, hosted on Cloudflare Workers, adds these counts to daily totals by game version, platform and release channel. They carry no installation or session ID, so we cannot pick out or delete one person's part in them. We keep the totals as statistics. To stop them, turn off **Anonymous play totals** in **Settings**. That drops any unsent counts and turns off detailed play data too.
 
@@ -86,7 +90,7 @@ Neither kind includes your name, the names in your game, your saved careers, scr
 
 **Names packs and share codes.** You can rename the clubs and people in your game. To load a names pack, you pick the file yourself with your phone's file picker, and the game reads only that file. Packs you save stay on your device. If you copy a share code, the game puts the names you gave on your clipboard. It goes to someone else only if you send it.
 
-**Permissions.** The game asks Android for vibration and, from version 0.1.2, internet access.
+**Permissions.** The game uses vibration. From version 0.1.2 it can connect to the internet. From version 0.1.3 it also checks the network connection and includes permissions for the advertising ID, basic phone state and background work by the ad software.
 
 If you join the test, Google Play handles your sign-up and shows us the information listed in [App stores and purchases](#app-stores-and-purchases). Feedback you leave on Google Play or email to us is your choice.
 
