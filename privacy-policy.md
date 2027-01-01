@@ -120,23 +120,28 @@ Pressing F9 or double-tapping the button sends a report straight away. F7 starts
 
 Hero After Hero contains no ads or advertising SDKs.
 
+<a id="cheap-heat-windows-public-alpha"></a>
 ### Cheap Heat (Windows and browser, public alpha)
 
 Cheap Heat is a wrestling card game about a career on the road. Your career, the record of your past careers and your settings are saved on your computer, in `%APPDATA%\Jay Cee Software\Cheap Heat\`. If you played an older build, the first launch copies your saves there from `%APPDATA%\Godot\app_userdata\Cheap Heat\` and leaves the old files in place.
 
-You can also play Cheap Heat in your browser on itch.io. There, your career, your past careers and your settings are saved in your browser's storage for the game, not in a folder. Clearing that site data deletes them. Everything below about play totals works the same way in the browser.
+You can also play Cheap Heat in your browser on itch.io. There, your career, your past careers and your settings are saved in your browser's storage for the game, not in a folder. Clearing that site data deletes them. Everything below about play totals and return visits works the same way in the browser.
 
-**Play totals are off until you say yes.** The first time you start the game, it asks whether it may send play totals, with **Share** and **Don't share**. Nothing is sent before you answer, and nothing at all if you choose **Don't share** or close the question. If you choose **Share**, the game sends counts to our server on Cloudflare Workers, which adds them up each day by build and platform. They cover:
+**Play totals (from version 0.2.1, on by default).** When you open the game, it shows a short notice on the title screen and starts counting anonymous play totals right away, so the first counts can go out while the notice is on screen. Our server on Cloudflare Workers adds these counts up each day by build and platform. They cover:
 
 - launches, time played and which screens you visit;
 - game actions such as starting a career, playing a card or choosing a stop on the map, and whether the game accepted them;
 - how far careers get (first match, first win, the second Tier, how a career ended), split by class and by whether it is your first, second or a later career;
-- whether you take or skip the tips;
+- whether you take or skip the tips, and answers to the return-visits question;
 - errors, counted by broad kind and by the part of the game they came from, never the error text or a file path.
 
-These counts carry no install or session ID. Nothing you type, no names, no saves and no screenshots are sent. The game never uses your microphone. Error counts that could not be sent yet may wait in a small file next to your saves for up to six days, then they are sent or deleted. We cannot pick out or delete one person's part in the daily totals. We keep those totals as statistics. We delete the batch IDs used to avoid counting something twice after seven days.
+These counts carry no install or session ID. Nothing you type, no names, no saves and no screenshots are sent. The game never uses your microphone. [Cloudflare](https://www.cloudflare.com/privacypolicy/) processes your IP address to deliver these requests, and we do not include it in our play statistics. Error counts that could not be sent yet may wait in a small file next to your saves (or in your browser's storage) for up to six days, then they are sent or deleted. We cannot pick out or delete one person's part in the daily totals. We keep those totals as statistics, and delete the batch IDs used to avoid counting something twice after seven days.
 
-Turn off **Share play totals** in **Settings** at any time. Counts not yet sent, and that file, are deleted at once, and the game sends nothing more, also after you restart it.
+Turn off **Play totals** in **Settings** at any time. That stops both play totals and return visits at once, deletes unsent counts, that error-count file and any return-visit ID, and stays off after you restart. If your settings file cannot be read, or if your browser does not keep site storage, play totals stay off.
+
+**Return visits (from version 0.2.1, off until you say yes).** After the report of your first finished match, the game asks once whether it may keep a random ID on your device to see if you come back and where you stop, with **Yes, keep an ID** and **No, thanks**. Saying **No, thanks** (or closing the question) creates no ID and leaves play totals on. The game plays the same either way. Only if you choose **Yes, keep an ID**, the game stores a random install ID on your device and a session ID per launch, and sends events from then on to the same server: launches, play time, error counts, screens visited, starting a career, starting and finishing a match, reaching a new Tier, and how a career ends. Nothing from before you said yes is sent. Turn off **Return visits** in **Settings** at any time to stop sending events and delete the random ID and any unsent events from your device (play totals stay on unless you turn **Play totals** off too). Raw events on our server are deleted automatically after 30 days.
+
+**Version 0.2.0 and upgrades.** Version 0.2.0 asked first with **Share** and **Don't share**, sent nothing until you chose **Share**, and kept no install or session ID. When you update from 0.2.0 to 0.2.1 or later: if you chose **Don't share**, play totals stay off and the game never asks again. If you chose **Share**, play totals stay on with no ID, and you will see the return-visits question after a match.
 
 The public alpha has no feedback button. Settings and the end of a career have a **Tell us** button that opens the game's itch.io page in your browser, where you can leave a comment. itch.io handles that under its own privacy policy. Cheap Heat contains no ads or advertising SDKs.
 
@@ -208,7 +213,7 @@ Our games and apps never ask who you are, and the play data described above is t
 - **Podium Chasers play data:** turn **Anonymous usage totals** or **Share detailed play data** off in **Settings → Privacy** (or change your age group). Turning detailed play data off stops sharing and deletes the random ID and unsent events on your device; events already sent are deleted within 30 days.
 - **Director's Journey: Football play data:** turn **Anonymous play totals** or **Detailed play data** off in **Settings**. Turning detailed play data off deletes the random number and unsent events on your device. Events already sent are deleted within 30 days.
 - **Hero After Hero play data:** turn off **Anonymous play counts** in Settings to stop sharing. In playtests this also deletes the local ID and unsent events. To stop only the events, turn off **Return visits and milestones**. Older builds use **Share playtest data**. We delete events already sent within 90 days.
-- **Cheap Heat play data:** turn off **Share play totals** in **Settings** to stop sending counts. That deletes unsent counts and the waiting error-count file on your device. Daily totals carry no ID, so we cannot pick out one person's part in them.
+- **Cheap Heat play data:** in **Settings**, turn off **Return visits** to stop linking visits and delete the random ID and unsent events on your device, or turn off **Play totals** to stop both kinds of data and delete unsent counts, the waiting error-count file and any ID (in 0.2.0, turn off **Share play totals**). Raw events already sent are deleted after 30 days. Daily totals carry no ID, so we cannot pick out one person's part in them.
 - **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
 - **Ads:** use **Ad privacy options** in the game's settings where it appears, and the Google controls in [Ads from Google AdMob](#ads-from-google-admob). Google holds this data, so requests about it go to Google.
 - **An email you sent:** ask us and we will delete it.
