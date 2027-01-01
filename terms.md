@@ -6,7 +6,7 @@ description: "The terms for Jay Cee Software's games and apps across Android, Wi
 
 # Terms of Service — Jay Cee Software
 
-_Last updated: 20 December 2026_
+_Last updated: 1 January 2027_
 
 These are the terms for the games and apps Jay Cee Software publishes across Google Play, itch.io and the web. They are short because our titles are simple: there are no accounts, no subscriptions and no public content you upload. If a game or app is not listed in our [privacy policy](privacy-policy), it is not ours and these terms do not apply to it.
 
@@ -29,6 +29,14 @@ A paid edition is sold once through the store where it is listed (such as Google
 ## Your saves
 
 Progress is stored locally on your device (or in your browser's local storage for web builds). We cannot see it, restore it or move it to another device. Uninstalling the app or clearing browser storage deletes it. An update may change how a game plays; we try to keep existing saves working, and say so in the release notes when we cannot.
+
+## Data packs and share codes
+
+Some of our games let you rename clubs and people, load data packs (CSV or JSON files) and swap share codes. You may make, use and share these for the games that support them.
+
+**Only import or share content you have the right to use.** That covers names, text and anything else in a pack or code that may belong to someone else. You are responsible for the packs and codes you import, make or share.
+
+You keep any rights you have in the packs you make. We don't host, check or endorse packs and codes made by players.
 
 ## Updates, playtests and availability
 
