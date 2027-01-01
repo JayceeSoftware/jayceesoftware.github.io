@@ -20,7 +20,7 @@ image: /assets/hero-after-hero/overworld.jpg
       </p>
     </div>
     <div class="video">
-      <iframe src="https://www.youtube.com/embed/TQVMC1aKrjM" title="Hero After Hero trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/PpFSx-yCnTw" title="Hero After Hero trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -163,7 +163,7 @@ image: /assets/hero-after-hero/overworld.jpg
   },
   "sameAs": [
     "https://jaycee-software.itch.io/hero-after-hero",
-    "https://www.youtube.com/watch?v=TQVMC1aKrjM"
+    "https://www.youtube.com/watch?v=PpFSx-yCnTw"
   ],
   "inLanguage": ["en"]
 }
