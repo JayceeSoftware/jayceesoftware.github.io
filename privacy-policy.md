@@ -76,11 +76,17 @@ The game never sends your age answer, your name, your saved careers, your voice,
 
 ### Director's Journey: Football (Android, closed test on Google Play)
 
-Director's Journey: Football is a single-player football club management game. Your careers, achievements and settings stay on your device as described above. The game plays offline and doesn't ask Android for internet access, so it sends us nothing. It contains no advertising or analytics SDKs.
+Director's Journey: Football is a single-player football club management game. Your careers, achievements and settings stay on your device as described above. The game plays offline. From version 0.1.2 it uses the internet for play statistics. Versions 0.1.0 and 0.1.1 have no internet access and send us nothing. The game contains no ads, and no advertising or analytics software from other companies.
+
+**Anonymous play totals (on by default).** The game tells you about these on its title screen. It counts opens, time played, screens visited, game actions and their results, how careers start, how far they get and how they end, match results and how you followed them, errors (by broad kind and by the part of the game they came from, never the error text or a file path), and answers to the question below. Our server, hosted on Cloudflare Workers, adds these counts to daily totals by game version, platform and release channel. They carry no installation or session ID, so we cannot pick out or delete one person's part in them. We keep the totals as statistics. To stop them, turn off **Anonymous play totals** in **Settings**. That drops any unsent counts and turns off detailed play data too.
+
+**Detailed play data (off until you say yes).** After a match, the game asks once whether it may also keep a random number on your device. Only if you say yes, it links your visits under that number and sends the order and times of the screens, actions and results from then on. This shows us whether players come back and how careers go. The game plays the same either way. Turn off **Detailed play data** in **Settings** at any time. That deletes the number and any unsent events from your device. Events already on our server are deleted within 30 days.
+
+Neither kind includes your name, the names in your game, your saved careers, screenshots, sound or anything you type, and we never use them for advertising. [Cloudflare](https://www.cloudflare.com/privacypolicy/) processes your IP address to deliver these requests. We do not include it in our play statistics.
 
 **Names packs and share codes.** You can rename the clubs and people in your game. To load a names pack, you pick the file yourself with your phone's file picker, and the game reads only that file. Packs you save stay on your device. If you copy a share code, the game puts the names you gave on your clipboard. It goes to someone else only if you send it.
 
-**Permissions.** The game asks Android only for vibration.
+**Permissions.** The game asks Android for vibration and, from version 0.1.2, internet access.
 
 If you join the test, Google Play handles your sign-up and shows us the information listed in [App stores and purchases](#app-stores-and-purchases). Feedback you leave on Google Play or email to us is your choice.
 
@@ -194,6 +200,7 @@ Our games and apps never ask who you are, and the play data described above is t
 
 - **Guild Ledger (free)**. Open **Settings → Privacy**. Turn off **Share how I play** to stop linking visits or **Play statistics** to stop both kinds of statistics. In older versions, turn off **Analytics** under **Settings → Ads** to stop Firebase and clear its ID. Google deletes linked statistics within 14 months.
 - **Podium Chasers play data:** turn **Anonymous usage totals** or **Share detailed play data** off in **Settings → Privacy** (or change your age group). Turning detailed play data off stops sharing and deletes the random ID and unsent events on your device; events already sent are deleted within 30 days.
+- **Director's Journey: Football play data:** turn **Anonymous play totals** or **Detailed play data** off in **Settings**. Turning detailed play data off deletes the random number and unsent events on your device. Events already sent are deleted within 30 days.
 - **Hero After Hero play data:** turn off **Anonymous play counts** in Settings to stop sharing. In playtests this also deletes the local ID and unsent events. To stop only the events, turn off **Return visits and milestones**. Older builds use **Share playtest data**. We delete events already sent within 90 days.
 - **A feedback report you sent:** email us roughly when you sent it and what it was about, and we will find it and delete it.
 - **Ads:** use **Ad privacy options** in the game's settings where it appears, and the Google controls in [Ads from Google AdMob](#ads-from-google-admob). Google holds this data, so requests about it go to Google.
