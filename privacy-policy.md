@@ -74,6 +74,16 @@ The game never sends your age answer, your name, your saved careers, your voice,
 
 **Permissions.** The game asks Android for internet access, network status and vibration. Google's ads software adds access to the advertising ID, basic phone status (such as the type of mobile network) and short background tasks.
 
+### Director's Journey: Football (Android, closed test on Google Play)
+
+Director's Journey: Football is a single-player football club management game. Your careers, achievements and settings stay on your device as described above. The game plays offline and doesn't ask Android for internet access, so it sends us nothing. It contains no advertising or analytics SDKs.
+
+**Names packs and share codes.** You can rename the clubs and people in your game. To load a names pack, you pick the file yourself with your phone's file picker, and the game reads only that file. Packs you save stay on your device. If you copy a share code, the game puts the names you gave on your clipboard. It goes to someone else only if you send it.
+
+**Permissions.** The game asks Android only for vibration.
+
+If you join the test, Google Play handles your sign-up and shows us the information listed in [App stores and purchases](#app-stores-and-purchases). Feedback you leave on Google Play or email to us is your choice.
+
 ### Hero After Hero (browser and Windows)
 
 Hero After Hero is a 2D medieval sandbox RPG in a persistent world. Your worlds and settings are saved locally on your computer or in your browser's local storage.
