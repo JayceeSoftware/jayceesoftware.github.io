@@ -110,11 +110,11 @@ image: /assets/directors-journey-football/feature-1024x500.png
       </details>
       <details>
         <summary>Are there ads or purchases?</summary>
-        <div class="faq__a"><p>The test version has neither. When the game comes out, this page will say what it costs and whether it shows ads.</p></div>
+        <div class="faq__a"><p>There's nothing to buy in the game. Version 0.1.2 has no ads. From version 0.1.3, if you tell the game you're 18 or over, you may see a full-screen ad after a match report. If you choose Under 18 or skip the question, you get no ads.</p></div>
       </details>
       <details>
         <summary>What data does it collect?</summary>
-        <div class="faq__a"><p>The test version on Google Play sends us nothing. Our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> has the details.</p></div>
+        <div class="faq__a"><p>From version 0.1.2 the game counts things like play time and screens visited, and you can turn that off in Settings. From version 0.1.3, if you say you're 18 or over, Google's ad software also collects data. Our <a href="{{ '/privacy-policy' | relative_url }}">privacy policy</a> has the details.</p></div>
       </details>
       <details>
         <summary>Which languages does it support?</summary>
