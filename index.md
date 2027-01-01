@@ -83,9 +83,9 @@ image: /assets/brand/og-card-1200x630.png
       <h2 id="dev-title">What we're making next</h2>
     </div>
     <div class="dev-note__body">
-      <p>More single-player games, and a few small tools. We will add each one here with its own page once it is ready to play. Until then, no dates.</p>
+      <p>More single-player games, and a few small tools. The football game is in testing and has its own page. The others will get one once they are ready to play. Until then, no dates.</p>
       <ul class="dev-list">
-        <li><div><strong>Football club management</strong> <span>fictional clubs, leagues and players</span></div></li>
+        <li><div><strong><a href="{{ '/directors-journey-football/' | relative_url }}">Director's Journey: Football</a></strong> <span>running a football club from the boardroom, with fictional clubs and players</span></div></li>
         <li><div><strong>Open-wheel motorsport</strong> <span>managing a racing team</span></div></li>
         <li><div><strong>1970s/80s wrestling territory</strong> <span>a roguelike card RPG</span></div></li>
         <li><div><strong>Raindrop physics game</strong> <span>bending springy leaves from the canopy to the stream</span></div></li>
