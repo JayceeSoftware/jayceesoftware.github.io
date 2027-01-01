@@ -9,6 +9,7 @@
 - [Hero After Hero on itch.io](https://jaycee-software.itch.io/hero-after-hero)
 - [Hero After Hero trailer](https://www.youtube.com/watch?v=TQVMC1aKrjM)
 - [Director's Journey: Football](https://jayceesoftware.com/directors-journey-football/): run a football club from the boardroom. Football club management for Android from the director's seat, with fictional clubs; in testing, not out yet.
+- [Podium Chasers: Racing Manager](https://jayceesoftware.com/podium-chasers/): run an open-wheel racing team, from the factory to the pit wall. Racing team management for Android with fictional teams and drivers; in testing, not out yet.
 - [Discord (Jay Cee Software)](https://discord.gg/HjR2pK9PaK)
 - [YouTube (@jayceesoftware)](https://www.youtube.com/@jayceesoftware)
 - [itch.io (jaycee-software)](https://jaycee-software.itch.io)
