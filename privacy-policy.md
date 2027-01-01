@@ -6,7 +6,7 @@ description: "How Jay Cee Software's games and apps handle information across An
 
 # Privacy Policy — Jay Cee Software
 
-_Last updated: 31 December 2026_
+_Last updated: 1 January 2027_
 
 Jay Cee Software publishes indie games and apps across Android, Windows and the web. This policy covers all of them. It starts with the defaults every title follows. Then it says, title by title, what each one does with information about you, including any network access, telemetry or permissions. After that come the parts several titles share: Google's ads, the app stores and emails you send us. If a game or app is not listed below, it is not ours.
 
@@ -102,7 +102,7 @@ Hero After Hero contains no ads or advertising SDKs.
 
 ### Cheap Heat (Windows, public alpha)
 
-Cheap Heat is a wrestling card game about a career on the road. Your career, the record of your past careers and your settings are saved on your computer, in `%APPDATA%\Godot\app_userdata\Cheap Heat\`.
+Cheap Heat is a wrestling card game about a career on the road. Your career, the record of your past careers and your settings are saved on your computer, in `%APPDATA%\Jay Cee Software\Cheap Heat\`. If you played an older build, the first launch copies your saves there from `%APPDATA%\Godot\app_userdata\Cheap Heat\` and leaves the old files in place.
 
 **Play totals are off until you say yes.** The first time you start the game, it asks whether it may send play totals, with **Share** and **Don't share**. Nothing is sent before you answer, and nothing at all if you choose **Don't share** or close the question. If you choose **Share**, the game sends counts to our server on Cloudflare Workers, which adds them up each day by build and platform. They cover:
 
