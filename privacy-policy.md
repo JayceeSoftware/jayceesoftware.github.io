@@ -120,6 +120,8 @@ Hero After Hero contains no ads or advertising SDKs.
 
 Cheap Heat is a wrestling card game about a career on the road. Your career, the record of your past careers and your settings are saved on your computer, in `%APPDATA%\Jay Cee Software\Cheap Heat\`. If you played an older build, the first launch copies your saves there from `%APPDATA%\Godot\app_userdata\Cheap Heat\` and leaves the old files in place.
 
+You can also play Cheap Heat in your browser on itch.io. There, your career, your past careers and your settings are saved in your browser's storage for the game, not in a folder. Clearing that site data deletes them. Everything below about play totals works the same way in the browser.
+
 **Play totals are off until you say yes.** The first time you start the game, it asks whether it may send play totals, with **Share** and **Don't share**. Nothing is sent before you answer, and nothing at all if you choose **Don't share** or close the question. If you choose **Share**, the game sends counts to our server on Cloudflare Workers, which adds them up each day by build and platform. They cover:
 
 - launches, time played and which screens you visit;
